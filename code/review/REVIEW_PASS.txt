@@ -1,0 +1,1 @@
+2026-11-06T12:49:45Z goal300 convert lane (wave2 helper H2); review /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/goal300/convert/review/osf_75fet.md VERDICT PASS; load LOAD_OK (/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/loadcheck/osf_75fet.json)

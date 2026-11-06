@@ -72,3 +72,9 @@ Acquisition facts that the recording files do not state, with where each value c
 - 1192 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
 - Events are the onsets in the Homer s matrix of each file (one column per marker type). The release stores no condition names: the authors' converter CARE_NIRx2nirs.m builds one s column per distinct NIRx marker code in ascending code order, but the code values themselves are not kept in the .nirs files, and the number of columns differs between dyads (4 to 6). trial_type condition_k is therefore the k-th s column of that file; the same label can stand for different conditions in different dyads. The authors' general definitions (CARE_generalDefinitions.mat in github.com/tnguyen1992/MPI-CBS_Caregiver-Child-Interactions) name the codes collaboration 11, individual 12, baseline (rest) 13, talk 14, with durations 120, 120, 80 and 240 s; per the paper each session ran Task-Rest-Task-Rest-Task-Rest-Task-Verbal Conversation. Durations are n/a. Both members of a dyad carry the same marker onsets.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/osf_75fet/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 13 outlier recordings.

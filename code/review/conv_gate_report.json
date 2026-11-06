@@ -1,0 +1,46 @@
+{
+ "id": "osf_75fet",
+ "cid": "osf:75fet",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 2341,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 1638,
+   "warning:JSON_KEY_RECOMMENDED": 703
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 78,
+  "ok": 78,
+  "data_exact": 78,
+  "n_times_ok": 78,
+  "time_equal": 78,
+  "mne_ok": 78
+ },
+ "events": {
+  "expected": 1192,
+  "tsv": 1192,
+  "src_stim_rows": 1192,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0,
+  "onsets_beyond_recording": 0,
+  "onset_unparsable": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 475,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 475,
+ "bytes": 241447149,
+ "subjects": 78,
+ "hours": 31.367,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

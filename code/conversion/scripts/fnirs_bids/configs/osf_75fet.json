@@ -1,0 +1,40 @@
+{
+ "formats": [
+  "nirs"
+ ],
+ "include_regex": "^Data/NIRS/CARE_d\\d+[ab]_01_nirs_001\\.nirs$",
+ "exclude_regex": "CARE_d0(5b|6a|6b|7a|7b|8a|8b)_01_nirs_001\\.nirs$",
+ "subject_regex": "CARE_(d)(\\d+)([ab])_01_nirs_001\\.nirs$",
+ "group_regex": "CARE_d(\\d+)[ab]_01_nirs_001\\.nirs$",
+ "task": "problemsolving",
+ "subjects_expected": 78,
+ "subjects_evidence": "Data/NIRS holds 85 Homer2 .nirs files CARE_dNN{a,b}_01_nirs_001.nirs (one person each; a/b = NIRx Subject1/Subject2 of dyad NN per the authors' CARE_NIRx2nirs.m); 7 of them (d05b, d06a, d06b, d07a, d07b, d08a, d08b) have no MATLAB header and cannot be read (excluded); 78 readable files = 78 people from 40 dyads (d05a and d11a without partner file). Paper: 46 dyads recruited, 42 analysed.",
+ "length_unit": "cm",
+ "length_unit_evidence": "source SD.SpatialUnit = 'cm' in every readable file; the authors' CARE_createSDfile.m sets SD.SpatialUnit = 'cm' (NIRx probeInfo convention)",
+ "coord_system": "Other",
+ "coord_description": "Source/detector positions from the Homer SD structure (SrcPos/DetPos, cm), built by the authors' CARE_createSDfile.m from the NIRx probeInfo.mat template head (rotated with NIRx2nirs_probeInfo_rotate). Template positions, not measured on the participants.",
+ "events_note": "Events are the onsets in the Homer s matrix of each file (one column per marker type). The release stores no condition names: the authors' converter CARE_NIRx2nirs.m builds one s column per distinct NIRx marker code in ascending code order, but the code values themselves are not kept in the .nirs files, and the number of columns differs between dyads (4 to 6). trial_type condition_k is therefore the k-th s column of that file; the same label can stand for different conditions in different dyads. The authors' general definitions (CARE_generalDefinitions.mat in github.com/tnguyen1992/MPI-CBS_Caregiver-Child-Interactions) name the codes collaboration 11, individual 12, baseline (rest) 13, talk 14, with durations 120, 120, 80 and 240 s; per the paper each session ran Task-Rest-Task-Rest-Task-Rest-Task-Verbal Conversation. Durations are n/a. Both members of a dyad carry the same marker onsets.",
+ "not_converted_note": "Not converted: CARE_d09a/b_01_nirs_001.mat (Homer-like structures whose data variable is y, not d; whether y is raw intensity or processed is not documented), the 7 unreadable .nirs files, demographics/questionnaire/behaviour/WTC tables (Data/Demographics & Questionnaires, Data/WTC & Behavior), Presentation scripts, tangram templates, behavioural rating manual. They remain available from the source repository.",
+ "known_issues": [
+  "7 released .nirs files (CARE_d05b, d06a, d06b, d07a, d07b, d08a, d08b) start without a MATLAB file header and cannot be read by any MAT reader; they are not included.",
+  "Which member of a dyad (file suffix a = NIRx Subject1, b = Subject2) is the mother and which the child is not stated in the release or the paper.",
+  "No licence is stated on the OSF project; private copy, not for redistribution.",
+  "Condition labels per s column are not recoverable from the files (see Events)."
+ ],
+ "participants_note": [
+  "Labels are d<dyad><member>: dyad number and file suffix a/b (NIRx Subject1/Subject2) of the release; the group column is the dyad number.",
+  "Paper (Nguyen et al. 2020, Cortex 124:235-249): \"Data from forty-two mothers (mean age 36.26 years; SD = 4.81 years; range = 28-46 years) and their preschool children (19 boys and 23 girls; mean age 5;08 years ...) were analyzed for the present study. From the initially recruited forty-six mother-child pairs, four were excluded due to either technical problems or children not complying with the given instructions.\"",
+  "Per-dyad demographics (child sex and age, mother age and education) are in Data/Demographics & Questionnaires/demographics.csv of the release (column VP = dyad number); not carried into participants.tsv because the file does not say which recording member is the mother."
+ ],
+ "participants_json": {
+  "group": {
+   "Description": "Dyad number of the release (CARE_d<NN>a/b file names); members a and b of one dyad share it. Not a study group."
+  }
+ },
+ "census_row_override": {
+  "device": "NIRx NIRScout 8-16"
+ },
+ "census_row_override_evidence": "Paper doi:10.1016/j.cortex.2019.11.020, 2.3 fNIRS data acquisition: 'We used a NIRScout 8-16 (NIRx Medizintechnik GmbH, Germany) Optical Topography system'. The lane registered the census device as 'NIRx NIRScout' without the model variant.",
+ "paper_doi": "10.1016/j.cortex.2019.11.020",
+ "paper_title": "The effects of interaction quality on neural synchrony during mother-child problem solving (Nguyen et al. 2020, Cortex 124:235-249; its Open practices statement: \"NIRS, demographics, questionnaire and behavioral data as well as all digital study materials are stored on OSF: https://osf.io/75fet/\")"
+}

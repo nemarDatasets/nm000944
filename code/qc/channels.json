@@ -1,0 +1,219 @@
+{
+ "id": "osf_75fet",
+ "qc_version": "qc-1",
+ "n_recordings": 78,
+ "n_read": 78,
+ "channels_per_recording": {
+  "32": 78
+ },
+ "n_subjects": 78,
+ "recordings_per_subject": {
+  "1": 78
+ },
+ "channels_per_subject_max": {
+  "32": 78
+ },
+ "sources_used": {
+  "8": 78
+ },
+ "detectors_used": {
+  "8": 78
+ },
+ "sd_pairs": {
+  "16": 78
+ },
+ "wavelengths": {
+  "760,850": 78
+ },
+ "channel_types_total": {
+  "raw": 2496
+ },
+ "channel_type_sets": {
+  "raw:32": 78
+ },
+ "short_pairs": {
+  "0": 78
+ },
+ "short_how": {
+  "3D distance < 15 mm": 78
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-d02b/nirs/sub-d02b_task-problemsolving_nirs.snirf",
+   "subject": "d02b",
+   "why": [
+    "low SCI (z=-5.14)"
+   ]
+  },
+  {
+   "file": "sub-d04a/nirs/sub-d04a_task-problemsolving_nirs.snirf",
+   "subject": "d04a",
+   "why": [
+    "low SCI (z=-38.55)"
+   ]
+  },
+  {
+   "file": "sub-d04b/nirs/sub-d04b_task-problemsolving_nirs.snirf",
+   "subject": "d04b",
+   "why": [
+    "low SCI (z=-38.45)"
+   ]
+  },
+  {
+   "file": "sub-d13b/nirs/sub-d13b_task-problemsolving_nirs.snirf",
+   "subject": "d13b",
+   "why": [
+    "low SCI (z=-18.22)"
+   ]
+  },
+  {
+   "file": "sub-d14b/nirs/sub-d14b_task-problemsolving_nirs.snirf",
+   "subject": "d14b",
+   "why": [
+    "low SCI (z=-9.91)"
+   ]
+  },
+  {
+   "file": "sub-d16b/nirs/sub-d16b_task-problemsolving_nirs.snirf",
+   "subject": "d16b",
+   "why": [
+    "low SCI (z=-5.98)"
+   ]
+  },
+  {
+   "file": "sub-d19b/nirs/sub-d19b_task-problemsolving_nirs.snirf",
+   "subject": "d19b",
+   "why": [
+    "low SCI (z=-10.81)"
+   ]
+  },
+  {
+   "file": "sub-d21b/nirs/sub-d21b_task-problemsolving_nirs.snirf",
+   "subject": "d21b",
+   "why": [
+    "low SCI (z=-14.72)"
+   ]
+  },
+  {
+   "file": "sub-d29b/nirs/sub-d29b_task-problemsolving_nirs.snirf",
+   "subject": "d29b",
+   "why": [
+    "low SCI (z=-4.83)"
+   ]
+  },
+  {
+   "file": "sub-d32b/nirs/sub-d32b_task-problemsolving_nirs.snirf",
+   "subject": "d32b",
+   "why": [
+    "low SCI (z=-6.03)"
+   ]
+  },
+  {
+   "file": "sub-d34b/nirs/sub-d34b_task-problemsolving_nirs.snirf",
+   "subject": "d34b",
+   "why": [
+    "low SCI (z=-17.84)"
+   ]
+  },
+  {
+   "file": "sub-d42b/nirs/sub-d42b_task-problemsolving_nirs.snirf",
+   "subject": "d42b",
+   "why": [
+    "low SCI (z=-5.35)"
+   ]
+  },
+  {
+   "file": "sub-d46b/nirs/sub-d46b_task-problemsolving_nirs.snirf",
+   "subject": "d46b",
+   "why": [
+    "low SCI (z=-6.03)"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 13,
+ "outlier_subjects": [
+  {
+   "subject": "d02b",
+   "z_sci": -5.14,
+   "z_cardiac": 0.81
+  },
+  {
+   "subject": "d04a",
+   "z_sci": -38.55,
+   "z_cardiac": -1.24
+  },
+  {
+   "subject": "d04b",
+   "z_sci": -38.45,
+   "z_cardiac": 0.89
+  },
+  {
+   "subject": "d13b",
+   "z_sci": -18.22,
+   "z_cardiac": 6.41
+  },
+  {
+   "subject": "d14b",
+   "z_sci": -9.91,
+   "z_cardiac": 0.68
+  },
+  {
+   "subject": "d16b",
+   "z_sci": -5.98,
+   "z_cardiac": -0.97
+  },
+  {
+   "subject": "d19b",
+   "z_sci": -10.81,
+   "z_cardiac": -1.05
+  },
+  {
+   "subject": "d21b",
+   "z_sci": -14.72,
+   "z_cardiac": 0.26
+  },
+  {
+   "subject": "d29b",
+   "z_sci": -4.83,
+   "z_cardiac": -0.56
+  },
+  {
+   "subject": "d32b",
+   "z_sci": -6.03,
+   "z_cardiac": 3.0
+  },
+  {
+   "subject": "d34b",
+   "z_sci": -17.84,
+   "z_cardiac": 6.09
+  },
+  {
+   "subject": "d42b",
+   "z_sci": -5.35,
+   "z_cardiac": 0.07
+  },
+  {
+   "subject": "d46b",
+   "z_sci": -6.03,
+   "z_cardiac": 1.92
+  }
+ ],
+ "channel_stats_overall": {
+  "n_channels_total": 2496,
+  "pct_channels_flat_gt50": 0.0,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.0,
+  "sci_median_of_recordings": 0.950216,
+  "cardiac_frac_median_of_recordings": 0.0520917,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

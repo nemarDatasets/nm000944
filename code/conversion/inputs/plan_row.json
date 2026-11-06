@@ -1,0 +1,18 @@
+{
+ "id": "osf_75fet",
+ "cid": "osf:75fet",
+ "decision": "convert",
+ "reason": "goal300 new",
+ "family": "homer_nirs",
+ "fam_order": "1",
+ "hours": "",
+ "participants": "84",
+ "format": "homer_nirs",
+ "device": "NIRx NIRScout",
+ "licence": "unknown (OSF licence not stated)",
+ "size_gb": "",
+ "n_files": "",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/raw/osf_75fet",
+ "title": "The effects of interaction quality on neural synchrony during mother-child problem solving"
+}
