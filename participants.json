@@ -1,0 +1,8 @@
+{
+  "participant_id": {
+    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+  },
+  "group": {
+    "Description": "Dyad number of the release (CARE_d<NN>a/b file names); members a and b of one dyad share it. Not a study group."
+  }
+}

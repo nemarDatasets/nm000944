@@ -1,0 +1,5 @@
+{
+  "NIRSCoordinateSystem": "Other",
+  "NIRSCoordinateUnits": "cm",
+  "NIRSCoordinateSystemDescription": "Source/detector positions from the Homer SD structure (SrcPos/DetPos, cm), built by the authors' CARE_createSDfile.m from the NIRx probeInfo.mat template head (rotated with NIRx2nirs_probeInfo_rotate). Template positions, not measured on the participants."
+}

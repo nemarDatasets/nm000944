@@ -1,0 +1,12 @@
+{
+  "id": "osf_75fet",
+  "cid": "osf:75fet",
+  "format": "nirs",
+  "n_selected": 78,
+  "n_ok": 78,
+  "n_fail": 0,
+  "subjects": 78,
+  "hours": 31.367,
+  "rt_all": true,
+  "converter_commit": "7487420284"
+}

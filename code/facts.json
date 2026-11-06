@@ -1,0 +1,49 @@
+{
+  "facts": {
+    "wavelengths": {
+      "value": [
+        760.0,
+        850.0
+      ],
+      "confidence": "stated",
+      "source": "SD.Lambda of every readable .nirs file (78 files, scipy.io.loadmat in Job g3w2-75fet-insp2); paper: Nguyen et al. 2020, Cortex 124:235-249, doi:10.1016/j.cortex.2019.11.020 (CC BY; PDF https://pure.mpg.de/rest/items/item_3187448/component/file_3187453/content), 2.3 fNIRS data acquisition",
+      "quote": "SD.Lambda = [760, 850] in 78/78 files || The absorption of near-infrared light was measured at wavelengths of 760 and 850 mm [sic] and the sampling frequency was 7.81 Hz.",
+      "note": "the paper's 'mm' is a typo for nm; the file values are in nm"
+    },
+    "sampling_frequency": {
+      "value": 7.8125,
+      "confidence": "stated",
+      "source": "time vector t of every readable .nirs file (78 files, Job g3w2-75fet-insp2); paper: Nguyen et al. 2020, Cortex 124:235-249, doi:10.1016/j.cortex.2019.11.020 (CC BY; PDF https://pure.mpg.de/rest/items/item_3187448/component/file_3187453/content), 2.3 fNIRS data acquisition",
+      "quote": "t starts at 0, step 0.128 s in every file (min 0.12799999999970, max 0.12800000000016) = 7.8125 Hz || the sampling frequency was 7.81 Hz",
+      "note": "paper value 7.81 Hz is 7.8125 Hz rounded"
+    },
+    "device": {
+      "value": "NIRx NIRScout 8-16 (two probe sets of 8 sources and 8 detectors, one per person, hyperscanning)",
+      "confidence": "paper",
+      "source": "Nguyen et al. 2020, Cortex 124:235-249, doi:10.1016/j.cortex.2019.11.020 (CC BY; PDF https://pure.mpg.de/rest/items/item_3187448/component/file_3187453/content), 2.3 fNIRS data acquisition",
+      "quote": "We used a NIRScout 8-16 (NIRx Medizintechnik GmbH, Germany) Optical Topography system to record oxy-hemoglobin (HbO) and deoxy-hemoglobin (HbR) concentration changes for each dyad. ... In each probe set, eight sources and eight detectors were positioned, which resulted in 16 measurement channels with equal distances of 3 cm between the optodes.",
+      "note": "files: SD.nSrcs 8, SD.nDets 8, 16 source-detector pairs x 2 wavelengths (MeasList 32 rows) in every readable file"
+    },
+    "channel_kinds": {
+      "value": "raw CW light intensity (Homer2 d matrix; SNIRF dataType 1, NIRSCWAMPLITUDE), 16 source-detector pairs x 2 wavelengths per file, arbitrary NIRx intensity units",
+      "confidence": "stated",
+      "source": "release README.rtf (osf.io/75fet); authors' converter functions/CARE_NIRx2nirs.m (github.com/tnguyen1992/MPI-CBS_Caregiver-Child-Interactions), which writes the NIRx .wl1/.wl2 values into d; data check in Job g3w2-75fet-insp2",
+      "quote": "NIRS: Raw nirs data of each participant (.nirs file compatible with homer2) || d values positive in every file (minimum 4e-07, per-file medians 0.030-1.85, per-file maxima 0.88-3.05), as for NIRx raw intensity exports",
+      "note": "the paper's HbO/HbR values are derived later (MARA, band-pass, Beer-Lambert); this release holds the raw intensities"
+    },
+    "layout": {
+      "value": "Homer2 .nirs (MATLAB v5 MAT-file): d [samples x 32], t, s [samples x 4-6 marker columns], aux, SD (MeasList, Lambda, SrcPos/DetPos in cm)",
+      "confidence": "stated",
+      "source": "scipy.io.loadmat of the 78 readable files (Job g3w2-75fet-insp2)",
+      "quote": "keys ['SD', 'd', 's', 'aux', 't']; SD fields MeasList, Lambda, SrcPos, DetPos, nSrcs, nDets, SpatialUnit ('cm'), MeasListAct, MeasListVis"
+    }
+  },
+  "confidence_classes": {
+    "stated": "stated by the data release",
+    "paper": "stated by the associated paper",
+    "device-spec": "from the device specification, not the dataset",
+    "software-convention": "from the documented export convention of the software, not the dataset",
+    "derived-from-data": "derived from the data, not stated by the release"
+  },
+  "rule": "Find missing facts in the release, paper, device specification, software convention or data; record source, quote and confidence; never invent a value"
+}
