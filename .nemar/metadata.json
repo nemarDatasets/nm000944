@@ -1,0 +1,85 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Trinh Nguyen": {
+      "orcid": "0000-0003-0420-2147"
+    },
+    "Stefanie Hoehl": {
+      "orcid": "0000-0003-0472-0374"
+    },
+    "Hanna Schleihauf": {
+      "orcid": "0000-0003-4344-9070"
+    },
+    "Ezgi Kayhan": {
+      "orcid": "0000-0002-1725-220X"
+    },
+    "Pascal Vrticka": {
+      "orcid": "0000-0002-8920-5509"
+    },
+    "Daniel Matthes": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/75fet",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.cortex.2019.11.020",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000944",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000944",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Mother-child fNIRS hyperscanning during cooperative and individual tangram problem solving (Nguyen et al. 2020)",
+  "license": "LicenseRef-source-terms",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "230 MB (79 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Mother-child fNIRS hyperscanning recordings acquired while dyads solved tangram puzzles cooperatively and individually, used to study how interaction quality relates to interbrain neural synchrony. The BIDS-NIRS (SNIRF) conversion contains raw continuous-wave intensity recordings from 78 participants (mothers and preschool children) measured with a NIRx NIRScout system. It accompanies the Nguyen et al. (2020) Cortex study.",
+  "methods_description": "Recordings used a NIRx NIRScout 8-16 system with two probe sets (8 sources and 8 detectors each, 16 channels per person, 3 cm optode distance) at 760 and 850 nm and a sampling rate of 7.8125 Hz. Homer2 .nirs files with raw intensities were converted to SNIRF 1.1 without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "neural synchrony"
+    },
+    {
+      "term": "mother-child interaction"
+    },
+    {
+      "term": "cooperative problem solving"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "source_hash": "ff143c949f3ddb5c3f0c78a6e9a57e4591c17d9b4310d87229d8b8a000480aa4"
+}
