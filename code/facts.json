@@ -36,6 +36,161 @@
       "confidence": "stated",
       "source": "scipy.io.loadmat of the 78 readable files (Job g3w2-75fet-insp2)",
       "quote": "keys ['SD', 'd', 's', 'aux', 't']; SD fields MeasList, Lambda, SrcPos, DetPos, nSrcs, nDets, SpatialUnit ('cm'), MeasListAct, MeasListVis"
+    },
+    "device.make": {
+      "value": "NIRx",
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2019.11.020, fNIRS data acquisition, paragraph 26 (paper/report match 2026-11-08)",
+      "quote": "We used a NIRScout 8–16 (NIRx Medizintechnik GmbH, Germany) Optical Topography system",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "device.model": {
+      "value": "NIRScout 8-16",
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2019.11.020, fNIRS data acquisition, paragraph 26 (paper/report match 2026-11-08)",
+      "quote": "We used a NIRScout 8–16 (NIRx Medizintechnik GmbH, Germany) Optical Topography system",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (one system shared by the dyad (hyperscanning))"
+    },
+    "device.wavelengths_nm": {
+      "value": [
+        760,
+        850
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2019.11.020, fNIRS data acquisition, paragraph 26 (paper/report match 2026-11-08)",
+      "quote": "The absorption of near-infrared light was measured at wavelengths of 760 and 850 mm and the sampling frequency was 7.81 Hz.",
+      "note": "paper/report match verdict agree: the deposited data agree (paper writes 'mm' (typo for nm))"
+    },
+    "device.sampling_rate_hz": {
+      "value": 7.81,
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2019.11.020, fNIRS data acquisition, paragraph 26 (paper/report match 2026-11-08)",
+      "quote": "The absorption of near-infrared light was measured at wavelengths of 760 and 850 mm and the sampling frequency was 7.81 Hz.",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.system": {
+      "value": "10-20",
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2019.11.020, fNIRS data acquisition, paragraph 26 (paper/report match 2026-11-08)",
+      "quote": "The four 2 × 2 probe sets were attached to an EEG cap with 10–20 configuration.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.anchors_10_20": {
+      "value": [
+        "AF3",
+        "AF4",
+        "CP5",
+        "CP6"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2019.11.020, fNIRS data acquisition, paragraph 26 (paper/report match 2026-11-08)",
+      "quote": "the probe sets over the left and right dorsolateral prefrontal cortex (dlPFC) surrounded AF3 and AF4, whereas the probes on the left and right temporo-parietal junction (TPJ) surrounded CP5 and CP6",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.holder": {
+      "value": "EEG cap with 10-20 configuration (four 2 x 2 probe sets)",
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2019.11.020, fNIRS data acquisition, paragraph 26 (paper/report match 2026-11-08)",
+      "quote": "The four 2 × 2 probe sets were attached to an EEG cap with 10–20 configuration.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.n_sources": {
+      "value": 8,
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2019.11.020, fNIRS data acquisition, paragraph 26 (paper/report match 2026-11-08)",
+      "quote": "In each probe set, eight sources and eight detectors were positioned, which resulted in 16 measurement channels with equal distances of 3 cm between the optodes.",
+      "note": "paper/report match verdict agree: the deposited data agree (per participant)"
+    },
+    "placement.n_detectors": {
+      "value": 8,
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2019.11.020, fNIRS data acquisition, paragraph 26 (paper/report match 2026-11-08)",
+      "quote": "In each probe set, eight sources and eight detectors were positioned, which resulted in 16 measurement channels with equal distances of 3 cm between the optodes.",
+      "note": "paper/report match verdict agree: the deposited data agree (per participant)"
+    },
+    "placement.n_channels": {
+      "value": 16,
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2019.11.020, fNIRS data acquisition, paragraph 26 (paper/report match 2026-11-08)",
+      "quote": "In each probe set, eight sources and eight detectors were positioned, which resulted in 16 measurement channels with equal distances of 3 cm between the optodes.",
+      "note": "paper/report match verdict agree: the deposited data agree (per participant)"
+    },
+    "placement.sd_distance_mm": {
+      "value": 30,
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2019.11.020, fNIRS data acquisition, paragraph 26 (paper/report match 2026-11-08)",
+      "quote": "In each probe set, eight sources and eight detectors were positioned, which resulted in 16 measurement channels with equal distances of 3 cm between the optodes.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.regions": {
+      "value": [
+        "bilateral dorsolateral prefrontal cortex",
+        "bilateral temporo-parietal junction"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2019.11.020, fNIRS data acquisition, paragraph 26 (paper/report match 2026-11-08)",
+      "quote": "the probe sets over the left and right dorsolateral prefrontal cortex (dlPFC) surrounded AF3 and AF4, whereas the probes on the left and right temporo-parietal junction (TPJ) surrounded CP5 and CP6",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.n": {
+      "value": 84,
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2019.11.020, Participants, paragraph 24 (paper/report match 2026-11-08)",
+      "quote": "Data from forty-two mothers (mean age 36.26 years; SD = 4.81 years; range = 28–46 years) || From the initially recruited forty-six mother-child pairs, four were excluded due to either technical",
+      "note": "paper/report match verdict disagree: the deposited data show 78; the data were kept (42 analysed dyads = 84 people (42 mothers, 42 children); 46 dyads recruited; the deposit holds 39 dyads (78 people))"
+    },
+    "participants.age_mean": {
+      "value": {
+        "mothers_years": 36.26,
+        "children_months": 68
+      },
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2019.11.020, Participants, paragraph 24 (paper/report match 2026-11-08)",
+      "quote": "Data from forty-two mothers (mean age 36.26 years; SD = 4.81 years; range = 28–46 years) || their preschool children (19 boys and 23 girls; mean age 5; 08 years; SD = 0; 04 years; range = 5; 00–6; 01)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (children: mean 5;08 years;months = 68 months)"
+    },
+    "participants.age_sd": {
+      "value": {
+        "mothers_years": 4.81,
+        "children_months": 4
+      },
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2019.11.020, Participants, paragraph 24 (paper/report match 2026-11-08)",
+      "quote": "Data from forty-two mothers (mean age 36.26 years; SD = 4.81 years; range = 28–46 years) || their preschool children (19 boys and 23 girls; mean age 5; 08 years; SD = 0; 04 years; range = 5; 00–6; 01)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (children: SD 0;04 years;months = 4 months)"
+    },
+    "participants.age_range": {
+      "value": {
+        "mothers_years": [
+          28,
+          46
+        ],
+        "children_months": [
+          60,
+          73
+        ]
+      },
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2019.11.020, Participants, paragraph 24 (paper/report match 2026-11-08)",
+      "quote": "Data from forty-two mothers (mean age 36.26 years; SD = 4.81 years; range = 28–46 years) || their preschool children (19 boys and 23 girls; mean age 5; 08 years; SD = 0; 04 years; range = 5; 00–6; 01)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (children: 5;00-6;01 years;months = 60-73 months)"
+    },
+    "participants.age_unit": {
+      "value": "years (mothers); years;months (children)",
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2019.11.020, Participants, paragraph 24 (paper/report match 2026-11-08)",
+      "quote": "their preschool children (19 boys and 23 girls; mean age 5; 08 years; SD = 0; 04 years; range = 5; 00–6; 01)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.population": {
+      "value": [
+        "adults (mothers)",
+        "children (preschool, typically developing)"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.1016/j.cortex.2019.11.020, Participants, paragraph 24 (paper/report match 2026-11-08)",
+      "quote": "The pairs were all caucasian and children were typically developing.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     }
   },
   "confidence_classes": {

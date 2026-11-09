@@ -62,6 +62,7 @@ Acquisition facts that the recording files do not state, with where each value c
 - Which member of a dyad (file suffix a = NIRx Subject1, b = Subject2) is the mother and which the child is not stated in the release or the paper.
 - No licence is stated on the OSF project; private copy, not for redistribution.
 - Condition labels per s column are not recoverable from the files (see Events).
+- Paper/report check, participants.n: the paper states 84 (doi:10.1016/j.cortex.2019.11.020, Participants, paragraph 24); the deposited data show 78 (match note: 42 analysed dyads = 84 people (42 mothers, 42 children); 46 dyads recruited; the deposit holds 39 dyads (78 people)). The data were kept as released (raw data are the reference).
 
 ## Optode positions
 
@@ -78,3 +79,15 @@ Acquisition facts that the recording files do not state, with where each value c
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 13 outlier recordings.
+
+## Paper and verification
+
+- Paper: Trinh Nguyen (first author) (2019). The effects of interaction quality on neural synchrony during mother-child problem solving. Cortex. https://doi.org/10.1016/j.cortex.2019.11.020
+- Association with this dataset: confirmed (data statement: OSF record 75fet carries the paper's title (creator Matthes D.); the paper's Open practices section only describes access on request / deposit R [...]; N: 46 mother-child pairs recruited, 42 analysed (84 people) / deposit 78 sub-* folders (39 dyads x 2); task: cooperative vs individual tangram puzzle solving with rest phases / deposit TaskName problemsolving (78 recordings); device: NIRx NIRScout 8-16, 8 sources + 8 detectors and 16 channels per person, 760/850, 7.81 Hz / deposit NIRScout, 8 src, 8 det, 16 pairs per file, 760/850 nm [...]; authors: Nguyen T., Schleihauf H., Kayhan E., Matthes D., Vrticka P., Hoehl S. (Cortex 2020) / deposit Authors: Nguyen; Hoehl; Schleihauf; Kayhan; Vrticka; Matt [...]).
+- Checked against this deposit at commit 3ed82524b1a6 (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- No copy of the paper in this deposit: the licence of the available copy (tdm-only) does not allow redistribution; citation and short quotes only.
+- Agrees (5): device.wavelengths_nm (760, 850); device.sampling_rate_hz (7.81); placement.n_sources (8); placement.n_detectors (8); placement.n_channels (16).
+- Filled in from the paper (4): Manufacturer = NIRx in *_nirs.json (78 files) (doi:10.1016/j.cortex.2019.11.020, fNIRS data acquisition, paragraph 26); ManufacturersModelName = NIRScout 8-16 in *_nirs.json (78 files) (doi:10.1016/j.cortex.2019.11.020, fNIRS data acquisition, paragraph 26; note: one system shared by the dyad (hyperscanning)); NIRSPlacementScheme = montage relative to the 10-20 system, with reference to AF3, AF4, CP5, CP6, over bilateral dorsolateral prefrontal corte [...] in *_nirs.json (78 files) (doi:10.1016/j.cortex.2019.11.020, fNIRS data acquisition, paragraph 26; rule: descriptive); EthicsApprovals = Procedures were approved by the local ethics committee. in dataset_description.json (doi:10.1016/j.cortex.2019.11.020, Participants, paragraph 24).
+- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (8): placement.holder (EEG cap with 10-20 configuration (four 2 x 2 probe sets)); placement.sd_distance_mm (30); placement.regions (bilateral dorsolateral prefrontal cortex, bilateral temporo-parietal junction); participants.age_mean (mothers_years: 36.26; children_months: 68); participants.age_sd (mothers_years: 4.81; children_months: 4); participants.age_range (mothers_years: 28, 46; children_months: 60, 73); participants.age_unit (years (mothers); years;months (children)); participants.population (adults (mothers), children (preschool, typically developing)).
+- Disagrees (1): participants.n: deposit 78, paper 84. The data were kept; see Known issues.
+- Ethics (paper): "Procedures were approved by the local ethics committee." (doi:10.1016/j.cortex.2019.11.020, Participants, paragraph 24); consent: "mothers gave written consent for both themselves and their children before participating in the study.".

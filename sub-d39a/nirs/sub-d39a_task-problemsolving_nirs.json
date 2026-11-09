@@ -44,5 +44,8 @@
       "Source": "scipy.io.loadmat of the 78 readable files (Job g3w2-75fet-insp2)",
       "Quote": "keys ['SD', 'd', 's', 'aux', 't']; SD fields MeasList, Lambda, SrcPos, DetPos, nSrcs, nDets, SpatialUnit ('cm'), MeasListAct, MeasListVis"
     }
-  }
+  },
+  "Manufacturer": "NIRx",
+  "ManufacturersModelName": "NIRScout 8-16",
+  "NIRSPlacementScheme": "montage relative to the 10-20 system, with reference to AF3, AF4, CP5, CP6, over bilateral dorsolateral prefrontal cortex, bilateral temporo-parietal junction (see README)"
 }

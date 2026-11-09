@@ -1,3 +1,11 @@
+1.0.2
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 3ed82524b1a6; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
+  - No copy of the paper added: the licence of the available copy (tdm-only) does not allow redistribution; citation and short quotes only.
+  - dataset_description.json: EthicsApprovals added (only fields that were missing).
+  - *_nirs.json: Manufacturer, ManufacturersModelName, NIRSPlacementScheme added to 78 sidecar files (descriptive fields stated by the paper); no value from the data changed.
+  - README Known issues: 1 disagreement(s) between the paper and the data recorded; the data were kept.
+  - code/facts.json: facts from the paper/report appended with their provenance.
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (106 files, 233,414,252 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 7487420284, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
