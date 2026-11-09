@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Mother-child fNIRS hyperscanning during cooperative and individual tangram problem solving (Nguyen et al. 2020)",
+  "description": "Mother-child fNIRS hyperscanning recordings acquired while dyads solved tangram puzzles cooperatively and individually, used to study how interaction quality relates to interpersonal neural synchrony. The release contains raw continuous-wave intensity data from 78 participants (39 dyads) recorded with a NIRx NIRScout system at 760 and 850 nm, converted to BIDS-NIRS (SNIRF). It is a converted copy of the public OSF release accompanying Nguyen et al. (2020).",
+  "methods_description": "Dual-brain fNIRS recorded with a NIRx NIRScout 8-16 system (two probe sets of 8 sources and 8 detectors per person, 16 channels each, 3 cm optode distance), wavelengths 760 and 850 nm, sampling rate 7.8125 Hz. Mothers and their preschool children performed a tangram problem-solving task in cooperative and individual conditions. Homer2 .nirs files were converted to SNIRF without filtering or resampling.",
+  "license": "LicenseRef-source-terms",
+  "dataset_type": "raw",
   "authors": {
     "Trinh Nguyen": {
       "orcid": "0000-0003-0420-2147"
@@ -19,6 +24,28 @@
     },
     "Daniel Matthes": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "neural synchrony"
+    },
+    {
+      "term": "mother-child interaction"
+    },
+    {
+      "term": "Problem Solving",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D011340"
+    },
+    {
+      "term": "social interaction"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/75fet",
@@ -41,45 +68,31 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Mother-child fNIRS hyperscanning during cooperative and individual tangram problem solving (Nguyen et al. 2020)",
-  "license": "LicenseRef-source-terms",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "230 MB (79 files)"
+    "452 MB (184 files)"
   ],
   "formats": [
+    ".csv",
+    ".docx",
+    ".exp",
     ".json",
+    ".mat",
+    ".md",
+    ".nirs",
+    ".pdf",
+    ".png",
+    ".py",
+    ".rtf",
+    ".sce",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt"
   ],
-  "description": "Mother-child fNIRS hyperscanning recordings acquired while dyads solved tangram puzzles cooperatively and individually, used to study how interaction quality relates to interbrain neural synchrony. The BIDS-NIRS (SNIRF) conversion contains raw continuous-wave intensity recordings from 78 participants (mothers and preschool children) measured with a NIRx NIRScout system. It accompanies the Nguyen et al. (2020) Cortex study.",
-  "methods_description": "Recordings used a NIRx NIRScout 8-16 system with two probe sets (8 sources and 8 detectors each, 16 channels per person, 3 cm optode distance) at 760 and 850 nm and a sampling rate of 7.8125 Hz. Homer2 .nirs files with raw intensities were converted to SNIRF 1.1 without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "hyperscanning"
-    },
-    {
-      "term": "neural synchrony"
-    },
-    {
-      "term": "mother-child interaction"
-    },
-    {
-      "term": "cooperative problem solving"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    }
-  ],
-  "source_hash": "ff143c949f3ddb5c3f0c78a6e9a57e4591c17d9b4310d87229d8b8a000480aa4"
+  "source_hash": "295ad7306c8976b0b11c07f1e654f68c81a7fb6541818f480daa7b594d74b0c4"
 }
