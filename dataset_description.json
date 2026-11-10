@@ -33,5 +33,10 @@
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.cortex.2019.11.020).",
   "EthicsApprovals": [
     "Procedures were approved by the local ethics committee."
+  ],
+  "Funding": [
+    "Studienstiftung des Deutschen Volkes",
+    "Max-Planck-Gesellschaft",
+    "Deutsche Forschungsgemeinschaft"
   ]
 }
