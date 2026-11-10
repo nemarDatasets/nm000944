@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mother-child fNIRS hyperscanning during cooperative and individual tangram problem solving (Nguyen et al. 2020)",
-  "description": "Mother-child fNIRS hyperscanning recordings acquired while dyads solved tangram puzzles cooperatively and individually, used to study how interaction quality relates to interpersonal neural synchrony. The release contains raw continuous-wave intensity data from 78 participants (39 dyads) recorded with a NIRx NIRScout system at 760 and 850 nm, converted to BIDS-NIRS (SNIRF). It is a converted copy of the public OSF release accompanying Nguyen et al. (2020).",
-  "methods_description": "Dual-brain fNIRS recorded with a NIRx NIRScout 8-16 system (two probe sets of 8 sources and 8 detectors per person, 16 channels each, 3 cm optode distance), wavelengths 760 and 850 nm, sampling rate 7.8125 Hz. Mothers and their preschool children performed a tangram problem-solving task in cooperative and individual conditions. Homer2 .nirs files were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains fNIRS hyperscanning recordings from mother-child dyads performing a tangram problem-solving task, in cooperative and individual conditions. It was collected to study how interaction quality relates to inter-brain neural synchrony. The recordings are raw continuous-wave intensity data from a NIRx NIRScout 8-16 system, converted to BIDS-NIRS (SNIRF) for 78 participants.",
+  "methods_description": "Dyads were recorded simultaneously with a NIRx NIRScout 8-16 system. Each person wore a probe set of 8 sources and 8 detectors, giving 16 channels per person at 3 cm separation. Wavelengths were 760 and 850 nm and the sampling rate was 7.8125 Hz. Raw intensities were converted from Homer2 .nirs files to SNIRF without filtering or resampling.",
   "license": "LicenseRef-source-terms",
   "dataset_type": "raw",
   "authors": {
@@ -38,12 +38,12 @@
       "term": "mother-child interaction"
     },
     {
-      "term": "Problem Solving",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D011340"
+      "term": "problem solving"
     },
     {
-      "term": "social interaction"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -94,5 +94,16 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "295ad7306c8976b0b11c07f1e654f68c81a7fb6541818f480daa7b594d74b0c4"
+  "funding_references": [
+    {
+      "funder_name": "Studienstiftung des Deutschen Volkes"
+    },
+    {
+      "funder_name": "Max-Planck-Gesellschaft"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft"
+    }
+  ],
+  "source_hash": "0e439832664b20f9d53c717664633a9cd2bc147d78442022f7658f4d3ac29944"
 }
