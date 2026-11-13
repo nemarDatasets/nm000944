@@ -2,7 +2,7 @@
 
 - Paper: Trinh Nguyen (first author) (2019). The effects of interaction quality on neural synchrony during mother-child problem solving. Cortex. https://doi.org/10.1016/j.cortex.2019.11.020
 - Association: confirmed (data statement: OSF record 75fet carries the paper's title (creator Matthes D.); the paper's Open practices section only describes access on request / deposit R [...]; N: 46 mother-child pairs recruited, 42 analysed (84 people) / deposit 78 sub-* folders (39 dyads x 2); task: cooperative vs individual tangram puzzle solving with rest phases / deposit TaskName problemsolving (78 recordings); device: NIRx NIRScout 8-16, 8 sources + 8 detectors and 16 channels per person, 760/850, 7.81 Hz / deposit NIRScout, 8 src, 8 det, 16 pairs per file, 760/850 nm [...]; authors: Nguyen T., Schleihauf H., Kayhan E., Matthes D., Vrticka P., Hoehl S. (Cortex 2020) / deposit Authors: Nguyen; Hoehl; Schleihauf; Kayhan; Vrticka; Matt [...]).
-- Match made by the facts lane against commit 3ed82524b1a63fd23f890f1fe9f69c9086cd4ea2; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 3ed82524b1a6 of this dataset.
 - Licence of the copy used: tdm-only (no redistribution: quotes cut to 200 characters).
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
