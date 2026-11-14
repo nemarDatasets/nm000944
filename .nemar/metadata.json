@@ -2,9 +2,9 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS hyperscanning of mother-child dyads during cooperative and individual tangram puzzles (Nguyen et al. 2020)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) hyperscanning recordings from mother-child dyads (preschool children) performing cooperative and individual tangram puzzle tasks. The data were collected to study how interaction quality relates to interpersonal neural synchrony during joint problem solving. This copy contains raw continuous-wave intensity recordings from 78 participants (dyads) converted to BIDS-NIRS in SNIRF format.",
-  "methods_description": "Recordings used a NIRx NIRScout 8-16 system with two probe sets per dyad (8 sources and 8 detectors each, 16 channels per person, 3 cm optode distance). Wavelengths were 760 and 850 nm, sampled at 7.8125 Hz. Raw Homer2 .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
-  "license": "LicenseRef-source-terms",
+  "description": "fNIRS hyperscanning recordings from mother-child dyads performing cooperative and individual tangram puzzles, collected to study how interaction quality relates to interbrain neural synchrony. The BIDS-NIRS conversion contains raw continuous-wave intensity data (SNIRF) from 78 converted recordings (one per participant, 78 subjects), acquired with a NIRx NIRScout 8-16 system at 760 and 850 nm. Seven further released .nirs files could not be read and are not included. The associated paper (Nguyen et al. 2020) analyzed 42 mother-child dyads; this count refers to the paper's analyzed sample, not to the number of converted recordings. Other release files (demographics, questionnaires, behavioral tables, scripts) were not converted and remain available from the source repository.",
+  "methods_description": "Dual-brain fNIRS recorded with a NIRx NIRScout 8-16 system, with two probe sets of 8 sources and 8 detectors (16 channels per person, 3 cm optode distance), at 760 and 850 nm and a sampling rate of 7.8125 Hz. Mothers and preschool children solved tangram puzzles cooperatively and individually. Original Homer2 .nirs files were converted to SNIRF without filtering or resampling.",
+  "license": "unknown",
   "dataset_type": "raw",
   "authors": {
     "Trinh Nguyen": {
@@ -32,19 +32,19 @@
       "term": "hyperscanning"
     },
     {
-      "term": "neural synchrony"
+      "term": "mother-child interaction"
     },
     {
-      "term": "mother-child interaction"
+      "term": "interpersonal neural synchrony"
     },
     {
       "term": "problem solving"
     },
     {
-      "term": "cooperation"
+      "term": "tangram puzzle"
     },
     {
-      "term": "tangram puzzle"
+      "term": "Near-Infrared Spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -106,5 +106,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "29e08e5f53f53e965bb4dfe7f1e5235e9a165be966806c9d8d77aa482d2f3088"
+  "source_hash": "6c31e16049afb77a056cb9ec9d3fd1e3e49e321f836f253c129278ebcfffcf51"
 }
