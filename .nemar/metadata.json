@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Mother-child fNIRS hyperscanning during cooperative and individual tangram problem solving (Nguyen et al. 2020)",
-  "description": "This dataset contains fNIRS hyperscanning recordings from mother-child dyads performing a tangram problem-solving task, in cooperative and individual conditions. It was collected to study how interaction quality relates to inter-brain neural synchrony. The recordings are raw continuous-wave intensity data from a NIRx NIRScout 8-16 system, converted to BIDS-NIRS (SNIRF) for 78 participants.",
-  "methods_description": "Dyads were recorded simultaneously with a NIRx NIRScout 8-16 system. Each person wore a probe set of 8 sources and 8 detectors, giving 16 channels per person at 3 cm separation. Wavelengths were 760 and 850 nm and the sampling rate was 7.8125 Hz. Raw intensities were converted from Homer2 .nirs files to SNIRF without filtering or resampling.",
+  "title": "fNIRS hyperscanning of mother-child dyads during cooperative and individual tangram puzzles (Nguyen et al. 2020)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) hyperscanning recordings from mother-child dyads (preschool children) performing cooperative and individual tangram puzzle tasks. The data were collected to study how interaction quality relates to interpersonal neural synchrony during joint problem solving. This copy contains raw continuous-wave intensity recordings from 78 participants (dyads) converted to BIDS-NIRS in SNIRF format.",
+  "methods_description": "Recordings used a NIRx NIRScout 8-16 system with two probe sets per dyad (8 sources and 8 detectors each, 16 channels per person, 3 cm optode distance). Wavelengths were 760 and 850 nm, sampled at 7.8125 Hz. Raw Homer2 .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "LicenseRef-source-terms",
   "dataset_type": "raw",
   "authors": {
@@ -41,9 +41,10 @@
       "term": "problem solving"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "cooperation"
+    },
+    {
+      "term": "tangram puzzle"
     }
   ],
   "related_identifiers": [
@@ -66,6 +67,17 @@
       "identifier": "https://nemar.org/dataset/nm000944",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Studienstiftung des Deutschen Volkes"
+    },
+    {
+      "funder_name": "Max-Planck-Gesellschaft"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft"
     }
   ],
   "resource_type_general": "Dataset",
@@ -94,16 +106,5 @@
     ".tsv",
     ".txt"
   ],
-  "funding_references": [
-    {
-      "funder_name": "Studienstiftung des Deutschen Volkes"
-    },
-    {
-      "funder_name": "Max-Planck-Gesellschaft"
-    },
-    {
-      "funder_name": "Deutsche Forschungsgemeinschaft"
-    }
-  ],
-  "source_hash": "0e439832664b20f9d53c717664633a9cd2bc147d78442022f7658f4d3ac29944"
+  "source_hash": "29e08e5f53f53e965bb4dfe7f1e5235e9a165be966806c9d8d77aa482d2f3088"
 }
