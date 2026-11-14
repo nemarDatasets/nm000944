@@ -14,7 +14,7 @@ Associated paper: Nguyen et al. (2020). The effects of interaction quality on ne
 - Creators (repository metadata): Trinh Nguyen; Stefanie Hoehl; Hanna Schleihauf; Ezgi Kayhan; Pascal Vrticka; Daniel Matthes
 - Publication year: 2019
 - Licence stated by the source: unknown (OSF licence not stated)
-- The source uses its own terms (not an SPDX licence); dataset_description.json therefore says LicenseRef-source-terms. Read the terms at the source before any reuse.
+- The source states no licence; dataset_description.json therefore says unknown.
 - Associated paper: doi:10.1016/j.cortex.2019.11.020 (The effects of interaction quality on neural synchrony during mother-child problem solving (Nguyen et al. 2020, Cortex 124:235-249; its Open practices statement: "NIRS, demographics, questionnaire and behavioral data as well as all digital study materials are stored on OSF: https://osf.io/75fet/")) [dataset config (reviewed)]
 
 ## Contents of this copy

@@ -1,3 +1,7 @@
+1.0.7
+  - dataset_description.json License changed from LicenseRef-source-terms to unknown: the source states no licence and no terms (licence record re-checked 2026-11-13)
+  - README and sourcedata licence lines updated to match the source's stated licence (re-checked 2026-11-13)
+
 1.0.6
   - Name changed to "fNIRS hyperscanning of mother-child dyads during cooperative and individual tangram puzzles (Nguyen et al. 2020)" (was "Mother-child fNIRS hyperscanning during cooperative and individual tangram problem solving (Nguyen et al. 2020)")
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
