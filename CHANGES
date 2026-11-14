@@ -1,3 +1,9 @@
+1.0.6
+  - Name changed to "fNIRS hyperscanning of mother-child dyads during cooperative and individual tangram puzzles (Nguyen et al. 2020)" (was "Mother-child fNIRS hyperscanning during cooperative and individual tangram problem solving (Nguyen et al. 2020)")
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+  - Citation line with the publication year added to README (for the EEGDash year field)
+
 1.0.5
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 

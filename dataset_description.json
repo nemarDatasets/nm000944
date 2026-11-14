@@ -1,5 +1,5 @@
 {
-  "Name": "Mother-child fNIRS hyperscanning during cooperative and individual tangram problem solving (Nguyen et al. 2020)",
+  "Name": "fNIRS hyperscanning of mother-child dyads during cooperative and individual tangram puzzles (Nguyen et al. 2020)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "LicenseRef-source-terms",
@@ -20,7 +20,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "7487420284",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000944/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],
