@@ -1,10 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS hyperscanning of mother-child dyads during cooperative and individual tangram puzzles (Nguyen et al. 2020)",
-  "description": "This dataset contains fNIRS hyperscanning recordings from mother-child dyads performing cooperative and individual tangram puzzle tasks. It supports investigation of how interaction quality affects interpersonal neural synchrony during joint problem solving. Raw continuous-wave intensity data from 78 participants were recorded with a NIRx NIRScout system and converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "Recordings used a NIRScout 8-16 (NIRx) with two probe sets of 8 sources and 8 detectors each, giving 16 channels per person at 3 cm optode distance. Wavelengths were 760 and 850 nm, sampled at 7.8125 Hz. Raw Homer2 .nirs files were converted to SNIRF without filtering or resampling.",
-  "license": "unknown",
+  "title": "The effects of interaction quality on neural synchrony during mother-child problem solving",
+  "description": "This dataset contains fNIRS hyperscanning recordings from mother-child dyads performing a joint problem-solving (tangram) task, collected to examine how interaction quality relates to inter-brain neural synchrony. It provides raw continuous-wave intensity data from 78 participants, recorded with a NIRx NIRScout system and converted to BIDS-NIRS (SNIRF) format from the original OSF release.",
+  "methods_description": "Dyads of mothers and preschool children were recorded simultaneously with a NIRx NIRScout 8-16 system, using two probe sets of 8 sources and 8 detectors each (16 channels per person, 3 cm optode distance), at wavelengths of 760 and 850 nm and a sampling rate of 7.8125 Hz. Original Homer2 .nirs files were converted to SNIRF without filtering or resampling.",
+  "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
     "Trinh Nguyen": {
@@ -41,7 +41,7 @@
       "term": "problem solving"
     },
     {
-      "term": "tangram puzzle"
+      "term": "developmental neuroscience"
     }
   ],
   "related_identifiers": [
@@ -101,7 +101,8 @@
     ".sh",
     ".snirf",
     ".tsv",
-    ".txt"
+    ".txt",
+    ".yml"
   ],
-  "source_hash": "4abc3e4bbd77afca2353555f907f65e50e844c675ff36f40449e06f5da6bd5e7"
+  "source_hash": "c65a0dc8744562b695825c51916f0b614cc0fe41b83bd5f887ea48d7e57fef4a"
 }
