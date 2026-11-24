@@ -1,3 +1,9 @@
+1.0.10
+  - Restored original dataset Name (The effects of interaction quality on neural synchrony during mother-child problem solving).
+  - Set License to CC-BY-4.0 (CC-BY-4.0 (author consent 2026-11-23, Quynh Trinh Nguyen-Koschera)).
+  - Verified EthicsApprovals (Procedures were approved by the local ethics committee.).
+  - Updated README and enabled BIDS Validation GitHub Actions workflows (.github/workflows/{bids-validation,pr-merge,version-check}.yml).
+
 1.0.9
   - Version 1.0.9 recorded in dataset_description.json.
 

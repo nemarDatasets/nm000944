@@ -1,8 +1,8 @@
-# The effects of interaction quality on neural synchrony during mother-child problem solving (fNIRS)
+# The effects of interaction quality on neural synchrony during mother-child problem solving
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.cortex.2019.11.020-blue)](https://doi.org/10.1016/j.cortex.2019.11.020)
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+BIDS-NIRS (BIDS 1.10, SNIRF) conversion of the fNIRS data release (CC-BY-4.0 (author consent 2026-11-23, Quynh Trinh Nguyen-Koschera)).
 
 Associated paper: Nguyen et al. (2020). The effects of interaction quality on neural synchrony during mother-child problem solving. Cortex. https://doi.org/10.1016/j.cortex.2019.11.020
 
@@ -13,8 +13,7 @@ Associated paper: Nguyen et al. (2020). The effects of interaction quality on ne
 - URL: https://osf.io/75fet
 - Creators (repository metadata): Trinh Nguyen; Stefanie Hoehl; Hanna Schleihauf; Ezgi Kayhan; Pascal Vrticka; Daniel Matthes
 - Publication year: 2019
-- Licence stated by the source: unknown (OSF licence not stated)
-- The source states no licence; dataset_description.json therefore says unknown.
+- License: CC-BY-4.0 (author consent 2026-11-23, Quynh Trinh Nguyen-Koschera) (prior source metadata: none)
 - Associated paper: doi:10.1016/j.cortex.2019.11.020 (The effects of interaction quality on neural synchrony during mother-child problem solving (Nguyen et al. 2020, Cortex 124:235-249; its Open practices statement: "NIRS, demographics, questionnaire and behavioral data as well as all digital study materials are stored on OSF: https://osf.io/75fet/")) [dataset config (reviewed)]
 
 ## Contents of this copy
@@ -63,7 +62,6 @@ Acquisition facts that the recording files do not state, with where each value c
 
 - 7 released .nirs files (CARE_d05b, d06a, d06b, d07a, d07b, d08a, d08b) start without a MATLAB file header and cannot be read by any MAT reader; they are not included.
 - Which member of a dyad (file suffix a = NIRx Subject1, b = Subject2) is the mother and which the child is not stated in the release or the paper.
-- No licence is stated on the OSF project; private copy, not for redistribution.
 - Condition labels per s column are not recoverable from the files (see Events).
 - Paper/report check, participants.n: the paper states 84 (doi:10.1016/j.cortex.2019.11.020, Participants, paragraph 24); the deposited data show 78 (match note: 42 analysed dyads = 84 people (42 mothers, 42 children); 46 dyads recruited; the deposit holds 39 dyads (78 people)). The data were kept as released (raw data are the reference).
 
@@ -75,6 +73,10 @@ Acquisition facts that the recording files do not state, with where each value c
 
 - 1192 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
 - Events are the onsets in the Homer s matrix of each file (one column per marker type). The release stores no condition names: the authors' converter CARE_NIRx2nirs.m builds one s column per distinct NIRx marker code in ascending code order, but the code values themselves are not kept in the .nirs files, and the number of columns differs between dyads (4 to 6). trial_type condition_k is therefore the k-th s column of that file; the same label can stand for different conditions in different dyads. The authors' general definitions (CARE_generalDefinitions.mat in github.com/tnguyen1992/MPI-CBS_Caregiver-Child-Interactions) name the codes collaboration 11, individual 12, baseline (rest) 13, talk 14, with durations 120, 120, 80 and 240 s; per the paper each session ran Task-Rest-Task-Rest-Task-Rest-Task-Verbal Conversation. Durations are n/a. Both members of a dyad carry the same marker onsets.
+
+## Ethics
+
+- Approval: Procedures were approved by the local ethics committee.
 
 ## Source data, code and quality checks (version 1.0.1)
 
