@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The effects of interaction quality on neural synchrony during mother-child problem solving",
-  "description": "This dataset contains fNIRS hyperscanning recordings from mother-child dyads performing a joint problem-solving (tangram) task, collected to examine how interaction quality relates to inter-brain neural synchrony. It provides raw continuous-wave intensity data from 78 participants, recorded with a NIRx NIRScout system and converted to BIDS-NIRS (SNIRF) format from the original OSF release.",
-  "methods_description": "Dyads of mothers and preschool children were recorded simultaneously with a NIRx NIRScout 8-16 system, using two probe sets of 8 sources and 8 detectors each (16 channels per person, 3 cm optode distance), at wavelengths of 760 and 850 nm and a sampling rate of 7.8125 Hz. Original Homer2 .nirs files were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains fNIRS hyperscanning recordings from mother-child dyads performing a joint problem-solving (tangram) task, collected to examine how interaction quality relates to interbrain neural synchrony. It comprises 78 SNIRF recordings (42 dyads analyzed in the associated paper) acquired with a NIRx NIRScout 8-16 system, converted to BIDS-NIRS from the original OSF release. Raw continuous-wave intensity at 760 and 850 nm was recorded at 7.81 Hz.",
+  "methods_description": "Mother and child were recorded simultaneously with a NIRx NIRScout 8-16 system using two probe sets of 8 sources and 8 detectors each (16 channels per person, 3 cm optode distance), at wavelengths of 760 and 850 nm and a sampling rate of 7.8125 Hz. Homer2 .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,10 +38,12 @@
       "term": "mother-child interaction"
     },
     {
-      "term": "problem solving"
+      "term": "Problem Solving",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D011340"
     },
     {
-      "term": "developmental neuroscience"
+      "term": "interbrain coupling"
     }
   ],
   "related_identifiers": [
@@ -94,7 +96,6 @@
     ".md",
     ".nirs",
     ".pdf",
-    ".png",
     ".py",
     ".rtf",
     ".sce",
@@ -104,5 +105,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c65a0dc8744562b695825c51916f0b614cc0fe41b83bd5f887ea48d7e57fef4a"
+  "source_hash": "1556a465ba3c414f43dd54ab3a33d437e34fab2bdc70febfa7be9ff866c4153a"
 }
