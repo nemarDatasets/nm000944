@@ -6,6 +6,11 @@ BIDS-NIRS (BIDS 1.10, SNIRF) conversion of the fNIRS data release (CC-BY-4.0 (au
 
 Associated paper: Nguyen et al. (2020). The effects of interaction quality on neural synchrony during mother-child problem solving. Cortex. https://doi.org/10.1016/j.cortex.2019.11.020
 
+
+## Citation and contact
+
+Trinh Nguyen, Stefanie Hoehl, Hanna Schleihauf, Ezgi Kayhan, Pascal Vrticka, Daniel Matthes. "The effects of interaction quality on neural synchrony during mother-child problem solving". https://osf.io/75fet. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: osf (osf:75fet)
@@ -15,6 +20,17 @@ Associated paper: Nguyen et al. (2020). The effects of interaction quality on ne
 - Publication year: 2019
 - License: CC-BY-4.0 (author consent 2026-11-23, Quynh Trinh Nguyen-Koschera) (prior source metadata: none)
 - Associated paper: doi:10.1016/j.cortex.2019.11.020 (The effects of interaction quality on neural synchrony during mother-child problem solving (Nguyen et al. 2020, Cortex 124:235-249; its Open practices statement: "NIRS, demographics, questionnaire and behavioral data as well as all digital study materials are stored on OSF: https://osf.io/75fet/")) [dataset config (reviewed)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Procedures were approved by the local ethics committee..
+
+
+## At a glance
+
+- 78 participant(s); 78 SNIRF recording(s); task(s): problemsolving; device (sidecar): NIRx NIRScout 8-16; sampling 7.8125 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

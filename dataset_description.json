@@ -26,7 +26,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17605/osf.io/75fet",
+      "DOI": "10.17605/osf.io/75fet",
       "URL": "https://osf.io/75fet"
     }
   ],
@@ -39,5 +39,5 @@
     "Max-Planck-Gesellschaft",
     "Deutsche Forschungsgemeinschaft"
   ],
-  "Version": "1.0.10"
+  "Version": "1.0.11"
 }
