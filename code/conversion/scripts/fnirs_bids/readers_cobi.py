@@ -1,6 +1,6 @@
 """fNIR Devices COBI Studio (Modern) text recordings into the Recording model (no COBI/fNIRSoft software).
 
-Layout read from the files themselves (5 Nov 2026, goal300 convert lane, zenodo:20942414; release README: ".nir file
+Layout read from the files themselves (5 Nov 2026, conversion target convert lane, zenodo:20942414; release README: ".nir file
 contains the raw light intensity data that were recorded by COBI Studio Modern ... tab-separated ... the first column
 showing the relative time in seconds ... Every three columns after the first column represent the light intensity
 values for one optode in the order of 730nm light, Ambient light, and 850nm light"):

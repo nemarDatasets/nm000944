@@ -1,7 +1,7 @@
 {
  "cid": "osf:75fet",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/raw/osf_75fet",
+ "target_dir": "<PATH_TO_DATA>",
  "time": "2026-11-06T12:35:05Z",
  "recordings": [
   {

@@ -2,7 +2,7 @@
 mne_bids.read_raw_bids with fNIRS channel types, a sampling frequency equal to the sidecar, events = annotations,
 and plausible units. Read-only on the tree. Writes <out>/<id>.json and appends one line per dataset to <out>/summary.tsv.
 
-usage: loadcheck.py --out DIR [--root R6/work] [--jobs N] [--max-files N] id [id ...]
+usage: loadcheck.py --out DIR [--root <PATH_TO_DATA>] [--jobs N] [--max-files N] id [id ...]
 """
 import argparse
 import csv
@@ -178,10 +178,10 @@ def check_dataset(pid, root, max_files, direct=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--out', required=True)
-    ap.add_argument('--root', default='/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work')
+    ap.add_argument('--root', default='<PATH_TO_DATA>')
     ap.add_argument('--jobs', type=int, default=8)
     ap.add_argument('--max-files', type=int, default=0)
-    ap.add_argument('--roots', help='TSV id<TAB>bids path: check these trees (read-only) instead of R6/work/<id>/bids')
+    ap.add_argument('--roots', help='TSV id<TAB>bids path: check these trees (read-only) instead of R6<PATH_TO_DATA><id>/bids')
     ap.add_argument('ids', nargs='*')
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)

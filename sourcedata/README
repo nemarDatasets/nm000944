@@ -1,19 +1,16 @@
-# sourcedata of this private NEMAR copy
+# Source data
 
-## osf_75fet/: the original release, exactly as downloaded
+## OSF project 75fet
 
-- Source: osf osf:75fet, DOI https://doi.org/10.17605/osf.io/75fet, URL https://osf.io/75fet
-- Title (repository metadata): The effects of interaction quality on neural synchrony during mother-child problem solving
-- Retrieved: n/a by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
-- Licence stated by the source: unknown (OSF licence not stated) (unknown); see LICENCE-source.txt.
-- Files: 106 of 106 original files (233,414,252 of 233,414,252 bytes), same relative paths as released. Archives are kept as released (not unpacked).
-- Checksums: osf_75fet/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_none": 106}.
-- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 0 files) are not part of the release and are not included.
+- Source: [OSF 75fet](https://osf.io/75fet/), DOI https://doi.org/10.17605/osf.io/75fet.
+- Project title: The effects of interaction quality on neural synchrony during mother-child problem solving.
+- OSF project metadata last modified: **2026-11-23**. This is the upstream revision date recorded in `dataset_description.json` as the source version.
+- The source contains 106 original files (233,414,252 bytes). Archives are retained as released and are not unpacked.
+- `osf_75fet/MANIFEST.tsv` records paths, sizes, and checksums. Repository checksums were unavailable for the included files.
+- The source project does not state a license. The converted BIDS dataset has a separate CC-BY-4.0 license.
 
-## Privacy screen of the original files
+The five `CARE_*.sce` files under `osf_75fet/Stimuli & Presentation/Presentation/` show `01.07.2017` in lines 1–5. These are generic Presentation script authoring headers, not participant recording dates.
 
-Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
-- Left out: 0 files (0 bytes); reasons (files): none. List: osf_75fet/EXCLUDED.tsv.
-- Dates and times: 7 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
-- The BIDS validator does not read sourcedata/.
+## Source inventory and privacy
 
+The source inventory contains 106 files; the complete `sourcedata/` tree contains 109 files including this README, the source license record, and the manifest. Files were screened for direct identifiers before inclusion. No source files were omitted by that screen. Dates present in original source files are preserved as released; BIDS recording metadata does not include recording dates.

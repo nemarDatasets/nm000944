@@ -1,114 +1,42 @@
 # The effects of interaction quality on neural synchrony during mother-child problem solving
 
-[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.cortex.2019.11.020-blue)](https://doi.org/10.1016/j.cortex.2019.11.020)
+BIDS-NIRS 1.10 conversion of the fNIRS release at [OSF 75fet](https://osf.io/75fet/), licensed **CC-BY-4.0**.
 
-BIDS-NIRS (BIDS 1.10, SNIRF) conversion of the fNIRS data release (CC-BY-4.0 (author consent 2026-11-23, Quynh Trinh Nguyen-Koschera)).
+## Citation
 
-Associated paper: Nguyen et al. (2020). The effects of interaction quality on neural synchrony during mother-child problem solving. Cortex. https://doi.org/10.1016/j.cortex.2019.11.020
+Trinh Nguyen, Stefanie Hoehl, Hanna Schleihauf, Ezgi Kayhan, Pascal Vrticka, and Daniel Matthes. “The effects of interaction quality on neural synchrony during mother-child problem solving.” *Cortex* 124 (2020): 235–249. https://doi.org/10.1016/j.cortex.2019.11.020
 
+## Dataset at a glance
 
-## Citation and contact
+- 78 SNIRF recordings, 32 channels per recording, sampled at 7.81 Hz.
+- Total recording duration: 31.37 hours.
+- Recordings are raw light intensity; no filtering, resampling, cropping, or rescaling was applied.
+- 39 mother-child dyads are represented by 78 recordings. The release does not identify which member of each dyad is the mother.
+- The 7.81 Hz rate is the paper’s rounded value; the recorded time step corresponds to 7.8125 Hz.
+- The BIDS dataset is licensed CC-BY-4.0. OSF’s upstream component does not state a separate license.
 
-Trinh Nguyen, Stefanie Hoehl, Hanna Schleihauf, Ezgi Kayhan, Pascal Vrticka, Daniel Matthes. "The effects of interaction quality on neural synchrony during mother-child problem solving". https://osf.io/75fet. This deposit is a signal-identical BIDS conversion of that release.
+## Directory layout
 
-## Source
+```text
+.
+├── code/          Conversion code, inputs, processing configuration, and QC records
+├── derivatives/   Processed neuroimaging outputs and report
+├── sourcedata/    Original OSF release and source records (109 files)
+├── CHANGES        Dataset version history
+├── dataset_description.json
+└── README
+```
 
-- Repository: osf (osf:75fet)
-- Dataset DOI: https://doi.org/10.17605/osf.io/75fet
-- URL: https://osf.io/75fet
-- Creators (repository metadata): Trinh Nguyen; Stefanie Hoehl; Hanna Schleihauf; Ezgi Kayhan; Pascal Vrticka; Daniel Matthes
-- Publication year: 2019
-- License: CC-BY-4.0 (author consent 2026-11-23, Quynh Trinh Nguyen-Koschera) (prior source metadata: none)
-- Associated paper: doi:10.1016/j.cortex.2019.11.020 (The effects of interaction quality on neural synchrony during mother-child problem solving (Nguyen et al. 2020, Cortex 124:235-249; its Open practices statement: "NIRS, demographics, questionnaire and behavioral data as well as all digital study materials are stored on OSF: https://osf.io/75fet/")) [dataset config (reviewed)]
+The original release is documented in [sourcedata/README](sourcedata/README). Its five `CARE_*.sce` files contain a generic Presentation script authoring date (`01.07.2017`) in lines 1–5; these are script headers, not participant recording dates.
 
+## Conversion and limitations
 
-## Licence and ethics status (2026-12-01)
+Homer `.nirs` files were converted to SNIRF 1.1. The conversion preserves the original signal samples and time vectors. Seven released `.nirs` files have no readable MATLAB file header and are not included in the BIDS conversion. Two `.mat` files use a data variable other than the documented raw intensity variable and were not converted. Source files remain documented under `sourcedata/`.
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: Procedures were approved by the local ethics committee..
+Events represent onsets from the source marker matrix. The source does not preserve condition names, so `condition_k` labels identify marker columns within each recording and may not map consistently across dyads. Durations are unavailable. Optode positions are template positions from the source Homer structure, not participant-measured locations.
 
+The associated paper reports 42 analysed dyads (84 people), while the release contains 39 dyads (78 recordings). The deposited recordings were retained as released. The paper describes a NIRx NIRScout 8-16 system, two wavelengths (760 and 850 nm), and 7.81 Hz sampling.
 
-## At a glance
+## Code and processing
 
-- 78 participant(s); 78 SNIRF recording(s); task(s): problemsolving; device (sidecar): NIRx NIRScout 8-16; sampling 7.8125 Hz (conversion is signal-identical; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 78 of 78 selected (nirs files in the release); subjects: 78; total duration: 31.367 h.
-- fNIRS recording files found by the census, by format: {'nirs': 78}. Only the nirs files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 6, 'sce': 5, 'pdf': 3, 'mat': 2, 'rtf': 1, '': 1, 'docx': 1, 'exp': 1}. They stay available from the source repository.
-- Not converted: CARE_d09a/b_01_nirs_001.mat (Homer-like structures whose data variable is y, not d; whether y is raw intensity or processed is not documented), the 7 unreadable .nirs files, demographics/questionnaire/behaviour/WTC tables (Data/Demographics & Questionnaires, Data/WTC & Behavior), Presentation scripts, tangram templates, behavioural rating manual. They remain available from the source repository.
-- Tasks (BIDS task labels): problemsolving.
-- Device (census): NIRx NIRScout 8-16.
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 2496}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Participants
-
-- participants.tsv lists the 78 converted subjects. Columns group come from the source participants.tsv or the recording file headers (78 subjects).
-- Labels are d<dyad><member>: dyad number and file suffix a/b (NIRx Subject1/Subject2) of the release; the group column is the dyad number.
-- Paper (Nguyen et al. 2020, Cortex 124:235-249): "Data from forty-two mothers (mean age 36.26 years; SD = 4.81 years; range = 28-46 years) and their preschool children (19 boys and 23 girls; mean age 5;08 years ...) were analyzed for the present study. From the initially recruited forty-six mother-child pairs, four were excluded due to either technical problems or children not complying with the given instructions."
-- Per-dyad demographics (child sex and age, mother age and education) are in Data/Demographics & Questionnaires/demographics.csv of the release (column VP = dyad number); not carried into participants.tsv because the file does not say which recording member is the mother.
-
-## Conversion
-
-- Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 78 of 78 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted.
-
-## Data provenance
-
-Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
-
-| Fact | Value | Source | Quote | Confidence |
-|---|---|---|---|---|
-| Wavelengths (nm) | 760.0, 850.0 | SD.Lambda of every readable .nirs file (78 files, scipy.io.loadmat in Job g3w2-75fet-insp2); paper: Nguyen et al. 2020, Cortex 124:235-249, doi:10.1016/j.cor... | SD.Lambda = [760, 850] in 78/78 files // The absorption of near-infrared light was measured at wavelengths of 760 and 850 mm [sic] and the sampling frequency was 7.81 Hz. | stated |
-| Sampling frequency (Hz) | 7.8125 | time vector t of every readable .nirs file (78 files, Job g3w2-75fet-insp2); paper: Nguyen et al. 2020, Cortex 124:235-249, doi:10.1016/j.cortex.2019.11.020 ... | t starts at 0, step 0.128 s in every file (min 0.12799999999970, max 0.12800000000016) = 7.8125 Hz // the sampling frequency was 7.81 Hz | stated |
-| Device | NIRx NIRScout 8-16 (two probe sets of 8 sources and 8 detectors, one per pers... | Nguyen et al. 2020, Cortex 124:235-249, doi:10.1016/j.cortex.2019.11.020 (CC BY; PDF https://pure.mpg.de/rest/items/item_3187448/component/file_3187453/conte... | We used a NIRScout 8-16 (NIRx Medizintechnik GmbH, Germany) Optical Topography system to record oxy-hemoglobin (HbO) and deoxy-hemoglobin (HbR) concentration changes for each dyad. ... In each probe set, eight sources and eight detectors were positioned, which resulted in 16 measurement channels with equal distances of 3 cm between the optodes. | paper |
-| Channel kinds | raw CW light intensity (Homer2 d matrix; SNIRF dataType 1, NIRSCWAMPLITUDE), ... | release README.rtf (osf.io/75fet); authors' converter functions/CARE_NIRx2nirs.m (github.com/tnguyen1992/MPI-CBS_Caregiver-Child-Interactions), which writes ... | NIRS: Raw nirs data of each participant (.nirs file compatible with homer2) // d values positive in every file (minimum 4e-07, per-file medians 0.030-1.85, per-file maxima 0.88-3.05), as for NIRx raw intensity exports | stated |
-| Channel layout | Homer2 .nirs (MATLAB v5 MAT-file): d [samples x 32], t, s [samples x 4-6 mark... | scipy.io.loadmat of the 78 readable files (Job g3w2-75fet-insp2) | keys ['SD', 'd', 's', 'aux', 't']; SD fields MeasList, Lambda, SrcPos, DetPos, nSrcs, nDets, SpatialUnit ('cm'), MeasListAct, MeasListVis | stated |
-
-- Wavelengths (nm): the paper's 'mm' is a typo for nm; the file values are in nm
-- Sampling frequency (Hz): paper value 7.81 Hz is 7.8125 Hz rounded
-- Device: files: SD.nSrcs 8, SD.nDets 8, 16 source-detector pairs x 2 wavelengths (MeasList 32 rows) in every readable file
-- Channel kinds: the paper's HbO/HbR values are derived later (MARA, band-pass, Beer-Lambert); this release holds the raw intensities
-
-## Known issues
-
-- 7 released .nirs files (CARE_d05b, d06a, d06b, d07a, d07b, d08a, d08b) start without a MATLAB file header and cannot be read by any MAT reader; they are not included.
-- Which member of a dyad (file suffix a = NIRx Subject1, b = Subject2) is the mother and which the child is not stated in the release or the paper.
-- Condition labels per s column are not recoverable from the files (see Events).
-- Paper/report check, participants.n: the paper states 84 (doi:10.1016/j.cortex.2019.11.020, Participants, paragraph 24); the deposited data show 78 (match note: 42 analysed dyads = 84 people (42 mothers, 42 children); 46 dyads recruited; the deposit holds 39 dyads (78 people)). The data were kept as released (raw data are the reference).
-
-## Optode positions
-
-- Positions stored in the source files were kept as they are (dimensions seen: [3]). Coordinate frame: Source/detector positions from the Homer SD structure (SrcPos/DetPos, cm), built by the authors' CARE_createSDfile.m from the NIRx probeInfo.mat template head (rotated with NIRx2nirs_probeInfo_rotate). Template positions, not measured on the participants.
-
-## Events
-
-- 1192 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- Events are the onsets in the Homer s matrix of each file (one column per marker type). The release stores no condition names: the authors' converter CARE_NIRx2nirs.m builds one s column per distinct NIRx marker code in ascending code order, but the code values themselves are not kept in the .nirs files, and the number of columns differs between dyads (4 to 6). trial_type condition_k is therefore the k-th s column of that file; the same label can stand for different conditions in different dyads. The authors' general definitions (CARE_generalDefinitions.mat in github.com/tnguyen1992/MPI-CBS_Caregiver-Child-Interactions) name the codes collaboration 11, individual 12, baseline (rest) 13, talk 14, with durations 120, 120, 80 and 240 s; per the paper each session ran Task-Rest-Task-Rest-Task-Rest-Task-Verbal Conversation. Durations are n/a. Both members of a dyad carry the same marker onsets.
-
-## Ethics
-
-- Approval: Procedures were approved by the local ethics committee.
-
-## Source data, code and quality checks (version 1.0.1)
-
-- sourcedata/osf_75fet/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 13 outlier recordings.
-
-## Paper and verification
-
-- Paper: Trinh Nguyen (first author) (2019). The effects of interaction quality on neural synchrony during mother-child problem solving. Cortex. https://doi.org/10.1016/j.cortex.2019.11.020
-- Association with this dataset: confirmed (data statement: OSF record 75fet carries the paper's title (creator Matthes D.); the paper's Open practices section only describes access on request / deposit R [...]; N: 46 mother-child pairs recruited, 42 analysed (84 people) / deposit 78 sub-* folders (39 dyads x 2); task: cooperative vs individual tangram puzzle solving with rest phases / deposit TaskName problemsolving (78 recordings); device: NIRx NIRScout 8-16, 8 sources + 8 detectors and 16 channels per person, 760/850, 7.81 Hz / deposit NIRScout, 8 src, 8 det, 16 pairs per file, 760/850 nm [...]; authors: Nguyen T., Schleihauf H., Kayhan E., Matthes D., Vrticka P., Hoehl S. (Cortex 2020) / deposit Authors: Nguyen; Hoehl; Schleihauf; Kayhan; Vrticka; Matt [...]).
-- Checked against this deposit at commit 3ed82524b1a6 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- No copy of the paper in this deposit: the licence of the available copy (tdm-only) does not allow redistribution; citation and short quotes only.
-- Agrees (5): device.wavelengths_nm (760, 850); device.sampling_rate_hz (7.81); placement.n_sources (8); placement.n_detectors (8); placement.n_channels (16).
-- Filled in from the paper (4): Manufacturer = NIRx in *_nirs.json (78 files) (doi:10.1016/j.cortex.2019.11.020, fNIRS data acquisition, paragraph 26); ManufacturersModelName = NIRScout 8-16 in *_nirs.json (78 files) (doi:10.1016/j.cortex.2019.11.020, fNIRS data acquisition, paragraph 26; note: one system shared by the dyad (hyperscanning)); NIRSPlacementScheme = montage relative to the 10-20 system, with reference to AF3, AF4, CP5, CP6, over bilateral dorsolateral prefrontal corte [...] in *_nirs.json (78 files) (doi:10.1016/j.cortex.2019.11.020, fNIRS data acquisition, paragraph 26; rule: descriptive); EthicsApprovals = Procedures were approved by the local ethics committee. in dataset_description.json (doi:10.1016/j.cortex.2019.11.020, Participants, paragraph 24).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (8): placement.holder (EEG cap with 10-20 configuration (four 2 x 2 probe sets)); placement.sd_distance_mm (30); placement.regions (bilateral dorsolateral prefrontal cortex, bilateral temporo-parietal junction); participants.age_mean (mothers_years: 36.26; children_months: 68); participants.age_sd (mothers_years: 4.81; children_months: 4); participants.age_range (mothers_years: 28, 46; children_months: 60, 73); participants.age_unit (years (mothers); years;months (children)); participants.population (adults (mothers), children (preschool, typically developing)).
-- Disagrees (1): participants.n: deposit 78, paper 84. The data were kept; see Known issues.
-- Ethics (paper): "Procedures were approved by the local ethics committee." (doi:10.1016/j.cortex.2019.11.020, Participants, paragraph 24); consent: "mothers gave written consent for both themselves and their children before participating in the study.".
+`code/conversion/run.sh` documents conversion from the bundled source data. `code/processing/` contains a configurable fNIRS processing pipeline; see its README for usage. `code/qc/` contains conversion quality summaries.

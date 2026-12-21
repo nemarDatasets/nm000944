@@ -18,7 +18,7 @@
  "known_issues": [
   "7 released .nirs files (CARE_d05b, d06a, d06b, d07a, d07b, d08a, d08b) start without a MATLAB file header and cannot be read by any MAT reader; they are not included.",
   "Which member of a dyad (file suffix a = NIRx Subject1, b = Subject2) is the mother and which the child is not stated in the release or the paper.",
-  "No licence is stated on the OSF project; private copy, not for redistribution.",
+  "No licence is stated on the OSF project; copy, .",
   "Condition labels per s column are not recoverable from the files (see Events)."
  ],
  "participants_note": [

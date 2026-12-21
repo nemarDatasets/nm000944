@@ -3,7 +3,7 @@ nirs.core.Data MCOS objects, one planned recording per object with labels read f
 readers_nirstoolbox, reader `nirstoolbox` / block `ntb`, which selects elements by a description regex).
 
 scipy.io cannot read MATLAB class objects (MCOS); the file is read with mat-io (`matio.load_from_mat`, PyPI mat-io). The
-mat-io install dir is found from the environment variable FNIRS_MATIO_PATH (a `pip install --target` dir) or the goal300
+mat-io install dir is found from the environment variable FNIRS_MATIO_PATH (a `pip install --target` dir) or the conversion target
 lane dir below; mat-io is imported only when a file is read.
 
 nirs.core.Data properties used: data [time x channel], time [time x 1] (s), probe.link (table source / detector / type;
@@ -41,7 +41,7 @@ import numpy as np
 from .model import CW_AMPLITUDE, PROCESSED, Channel, Recording, Stim
 
 MATIO_DIRS = [os.environ.get('FNIRS_MATIO_PATH', ''),
-              '/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/goal300/convert/pylib/matio']
+              '<PATH_TO_DATA>']
 _CACHE: dict = {}
 HB = {'hbo': 'HbO', 'hbr': 'HbR', 'hbt': 'HbT'}
 

@@ -2,7 +2,7 @@
 
 Format as read by Gowerlabs' own MATLAB reader lumomat (github.com/Gowerlabs/lumomat, +lumofile/read_lumo.m,
 private/load_lumo_desc.m, private/load_lumo_enum.m, write_SNIRF.m) and checked on the files of
-doi:10.17632/84gbpd8s5s (LUMO file version 0.1.1, software 0.5.0; goal300 lane, Nov 2026):
+doi:10.17632/84gbpd8s5s (LUMO file version 0.1.1, software 0.5.0; conversion target lane, Nov 2026):
 
 * ``metadata.toml``: ``lumo_file_version``, ``[file_names]`` (recordingdata / hardware / event / layout / log file
   names) and ``[[intensity_files]]`` (``file_name``, ``time_range`` = [first, last] frame time in ms after ``t_0``).

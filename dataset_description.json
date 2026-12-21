@@ -18,16 +18,17 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
-      "Version": "7487420284",
+      "Name": "fnirs_bids converter",
+      "Version": "1.0.12",
       "CodeURL": "https://github.com/nemarDatasets/nm000944/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Description": "Conversion of the OSF release to BIDS-NIRS."
     }
   ],
   "SourceDatasets": [
     {
       "DOI": "10.17605/osf.io/75fet",
-      "URL": "https://osf.io/75fet"
+      "URL": "https://osf.io/75fet",
+      "Version": "2026-11-23"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.cortex.2019.11.020).",
@@ -39,5 +40,5 @@
     "Max-Planck-Gesellschaft",
     "Deutsche Forschungsgemeinschaft"
   ],
-  "Version": "1.0.11"
+  "Version": "1.0.12"
 }
