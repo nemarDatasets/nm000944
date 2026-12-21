@@ -1,27 +1,27 @@
 #!/usr/bin/env bash
-# fnirs_deposit.sh = copy of <PATH_TO_DATA>/harness/dep1103finish_new.sh for lane fnirs-bids-1104 (Bruno 4 Nov 21:33 UTC:
-# convert all fNIRS datasets, one code_review_expert per dataset, upload to NEMAR PRIVATE). Changes: work dir R6<PATH_TO_DATA><ID>
-# (WID passed to the shared upload wrapper as ../../<PATH_TO_DATA><PATH_TO_DATA><ID>), no conversion step (the tree was converted,
-# gated and reviewed before; requires R6<PATH_TO_DATA><ID>/REVIEW_PASS and conv/gate_report.json verdict GATE_OK), gate adds the fNIRS
+# fnirs_deposit.sh = copy of "<PATH_TO_DATA>"/harness/dep1103finish_new.sh for lane fnirs-bids-1104 (Bruno 4 Nov 21:33 UTC:
+# convert all fNIRS datasets, one code_review_expert per dataset, upload to NEMAR PRIVATE). Changes: work dir R6"<PATH_TO_DATA><ID>"
+# (WID passed to the shared upload wrapper as ../../"<PATH_TO_DATA>"<PATH_TO_DATA>"<ID>"), no conversion step (the tree was converted,
+# gated and reviewed before; requires R6"<PATH_TO_DATA><ID>"/REVIEW_PASS and conv/gate_report.json verdict GATE_OK), gate adds the fNIRS
 # SNIRF/HDF5 privacy screen (fnirs_bids.privacy with forbidden tokens), dedupe terms from the plan row, VERIFY_OK markers go to
 # R6/events (not the iEEG lane_events). Chain: re-gate -> dedupe -> live gate pre -> create -> mku1024 S3 upload with sha256
 # read-back -> nemar-cli finish -> live gate post -> verify -> full sha256 read-back -> VERIFY_OK.
 # Never files a publication request, never tags/releases/renames/changes visibility, deletes nothing. DRYRUN=1 stops after dedupe.
-# Usage: fnirs_deposit.sh <ID> <snapdir>   Status: R6<PATH_TO_DATA><ID>/deposit/fnirs_deposit.status (last line DEP_DONE <nm> <sha> | DEP_HOLD | DEP_FAIL)
+# Usage: fnirs_deposit.sh "<ID>" "<snapdir>"   Status: R6"<PATH_TO_DATA><ID>"/deposit/fnirs_deposit.status (last line DEP_DONE "<nm>" "<sha>" | DEP_HOLD | DEP_FAIL)
 set -uo pipefail
-ROOT=<PATH_TO_DATA>; cd $ROOT
-R6=<PATH_TO_DATA>
-ID=$1; SNAP=$2; WID=../../<PATH_TO_DATA><PATH_TO_DATA>; W=$R6<PATH_TO_DATA>; T=$W/bids; D=$W/deposit; mkdir -p $W $D; ST=$D/fnirs_deposit.status
-# fb 05 Nov 03:15: own scratch dir for mku1024 per slot (slots of one deposit Job share /work; verify batches <PATH_TO_DATA><n> collided -> readfail)
-export MK_WORK=<PATH_TO_DATA>; mkdir -p $MK_WORK
-[ "$(readlink -f $ROOT<PATH_TO_DATA>)" = "$(readlink -f $W)" ] || { echo "WID does not resolve to W"; exit 2; }
+ROOT="${DATA_DIR:-.}"; cd $ROOT
+R6="${DATA_DIR:-.}"
+ID=$1; SNAP=$2; WID=../../"<PATH_TO_DATA><PATH_TO_DATA>"; W=$R6"<PATH_TO_DATA>"; T=$W/bids; D=$W/deposit; mkdir -p $W $D; ST=$D/fnirs_deposit.status
+# fb 05 Nov 03:15: own scratch dir for mku1024 per slot (slots of one deposit Job share /work; verify batches "<PATH_TO_DATA><n>" collided -> readfail)
+export MK_WORK="${DATA_DIR:-.}"; mkdir -p $MK_WORK
+[ "$(readlink -f $ROOT"<PATH_TO_DATA>")" = "$(readlink -f $W)" ] || { echo "WID does not resolve to W"; exit 2; }
 PY=$ROOT/env/bin/python; H=$ROOT/harness
 SHORT=fnirs-$ID
 mapfile -t PL < <($PY - "$R6/plan/plan.tsv" "$ID" <<'PYP'
 import csv,sys,re
 for r in csv.DictReader(open(sys.argv[1]),delimiter='\t'):
     if r['id']==sys.argv[2]:
-        c=list(csv.DictReader(open('<PATH_TO_DATA>')))
+        c=list(csv.DictReader(open('"<PATH_TO_DATA>"')))
         row=[x for x in c if x['cid']==r['cid']][0]
         doi=row['doi'] if row['doi']!='unknown' else ''
         idp=r['cid'].split(':',1)[-1]
@@ -36,7 +36,7 @@ PYP
 )
 UP=${PL[0]:-}; TERMS=("${PL[1]:-}" "${PL[2]:-}" "${PL[3]:-}")
 [ -n "$UP" ] && [ -n "${TERMS[0]}" ] || { echo "plan row not found for $ID"; exit 2; }
-LOCKD=$ROOT<PATH_TO_DATA>; mkdir -p $LOCKD
+LOCKD=$ROOT"<PATH_TO_DATA>"; mkdir -p $LOCKD
 say(){ echo "$(date -u +%FT%TZ) ${JOB_NAME:-?} $*" | tee -a $ST; }
 hold(){ say "DEP_HOLD $*"; exit 4; }
 lock(){ # take one of max 4 shared live-gate slots
@@ -72,7 +72,7 @@ laneM_setup_home
 export PATH="<PATH_TO_DATA>"
 clean(){ grep -v -E "Update available|bun update|Run: bun|^─|───"; }
 # the pod mounts only .../sdp190/bpinto: group quota 219,902,325,555,200 B (login-node xattr of sdp190, 2026-10-22); bpinto rbytes = group rbytes
-quota_free(){ $PY -c "import os;g='<PATH_TO_DATA>';b=g+'/bpinto'
+quota_free(){ $PY -c "import os;g='"<PATH_TO_DATA>"';b=g+'/bpinto'
 try: q=int(os.getxattr(g,'ceph.quota.max_bytes')); u=int(os.getxattr(g,'ceph.dir.rbytes'))
 except Exception: q=219902325555200; u=int(os.getxattr(b,'ceph.dir.rbytes'))
 print(q-u)"; }
@@ -87,7 +87,7 @@ if [ $RESUME = 0 ]; then
 fi
 NL=$(find $T -path $T/.git -prune -o -type f -links +1 -print | wc -l)
 say "tree multi-link files=$NL (expected 0: fresh conversion)"
-# ---- gate (skipped when work/<ID>/GATE already says OK and is newer than CONVERTED: same tree, gate already passed in this chain)
+# ---- gate (skipped when work/"<ID>"/GATE already says OK and is newer than CONVERTED: same tree, gate already passed in this chain)
 if [ $RESUME = 0 ] && grep -q '^OK' $W/GATE 2>/dev/null && [ $W/GATE -nt $W/CONVERTED ]; then
   say "gate: already OK ($(cut -c1-80 $W/GATE)); tree unchanged since CONVERTED"
 elif [ $RESUME = 0 ]; then
@@ -122,7 +122,7 @@ say "tree files=$NF bytes=$SZ"
 # ---- duplicate check
 if [ $RESUME = 0 ]; then
 DUP=$D/dupcheck.txt; : > $DUP
-for f in $ROOT<PATH_TO_DATA> $ROOT<PATH_TO_DATA> $R6<PATH_TO_DATA>; do dd=$(dirname $f); [ "$dd" = "$W" ] && continue
+for f in $ROOT"<PATH_TO_DATA>" $ROOT"<PATH_TO_DATA>" $R6"<PATH_TO_DATA>"; do dd=$(dirname $f); [ "$dd" = "$W" ] && continue
   for s in "${TERMS[@]:0:3}"; do grep -qs -F "$s" $dd/bids/README $dd/bids/dataset_description.json && echo "WORKDIR_HIT $dd $(cat $f) term=$s" >> $DUP; done; done
 $PY - $D/nemar_api_datasets.json <<'PYX' || true
 import json,sys,time,urllib.request
@@ -158,15 +158,15 @@ FUZZ=$(grep -v -E "^(API_|===)" $DUP | grep -oE "nm0[0-9]{5}" | sort -u | tr '\n
 say "dupcheck fuzzy search ids (names do not contain the terms; not blocking): $FUZZ"
 say "dupcheck: $(grep -o 'API_LIST_N [0-9]*' $DUP) workdir_hits=$(grep -c WORKDIR_HIT $DUP) api='${HITS}' search='${SHITS}' reviewed='${REV}'"
 NLS=$(grep -o 'API_LIST_N [0-9]*' $DUP | awk '{print $2}'); [ "${NLS:-0}" -ge 300 ] || hold "NEMAR API listing failed or short (n=${NLS:-none})"
-# dep1024d(from c): cached PRIVATE inventory (work/dep1023e/privinv: private_inventory.json + dd/<nm>.{json,README}); no GitHub calls
+# dep1024d(from c): cached PRIVATE inventory (work/dep1023e/privinv: private_inventory.json + dd/"<nm>".{json,README}); no GitHub calls
 # dep1025a: + work/dep1025a/privinv_new = dataset_description/README of the 13 private repos created after that cache (nm000601-nm000614, fetched 25 Oct 03:4xZ)
-PIV=$ROOT<PATH_TO_DATA>
-for s in "${TERMS[@]}"; do grep -l -i -F "$s" $PIV/private_inventory.json $PIV/dd/* $ROOT<PATH_TO_DATA> $ROOT<PATH_TO_DATA> $ROOT<PATH_TO_DATA> 2>/dev/null | sed "s#^#PRIVINV_HIT term=$s file=#" >> $DUP; done
+PIV=$ROOT"<PATH_TO_DATA>"
+for s in "${TERMS[@]}"; do grep -l -i -F "$s" $PIV/private_inventory.json $PIV/dd/* $ROOT"<PATH_TO_DATA>" $ROOT"<PATH_TO_DATA>" $ROOT"<PATH_TO_DATA>" 2>/dev/null | sed "s#^#PRIVINV_HIT term=$s file=#" >> $DUP; done
 PIH=$(grep PRIVINV_HIT $DUP | grep -oE "nm0[0-9]{5}" | sort -u | grep -v -E "^(${REV}none)$" | tr '\n' ' ')
 say "dupcheck private inventory (cached, $(ls $PIV/dd 2>/dev/null | wc -l) files): hits='${PIH}' $(grep -c PRIVINV_HIT $DUP) lines"
 [ -z "$PIH" ] && ! grep PRIVINV_HIT $DUP | grep -q private_inventory.json || hold "private inventory mentions this dataset: $PIH (see $DUP)"
 # dep1027herff: lane_events markers (another lane already verified this source?) - names + content
-EV0=$ROOT<PATH_TO_DATA>
+EV0=$ROOT"<PATH_TO_DATA>"
 for s in "${TERMS[@]}" "$SHORT"; do grep -l -i -F "$s" $EV0/* 2>/dev/null | sed "s#^#LANE_EVENT_HIT term=$s file=#" >> $DUP; done
 ls $EV0 2>/dev/null | grep -i -F "$SHORT" | sed "s#^#LANE_EVENT_HIT name=#" >> $DUP
 say "dupcheck lane_events ($(ls $EV0 | wc -l) markers): $(grep -c LANE_EVENT_HIT $DUP) hits"
@@ -234,7 +234,7 @@ if [ "$HEAD" = "$RMAIN" ]; then MAINOK=1; else
 fi
 anx "git annex find --include='*' --format='\${key}\t\${bytesize}\t\${file}\n'" > $D/annexed.tsv
 NA=$(grep -c . $D/annexed.tsv)
-python3 $H/b3w8_pennepi_s3check.py $NM $D/s3_objects.tsv <PATH_TO_DATA> > $D/s3check.log 2>&1; rm -f <PATH_TO_DATA>
+python3 $H/b3w8_pennepi_s3check.py $NM $D/s3_objects.tsv "<PATH_TO_DATA>" > $D/s3check.log 2>&1; rm -f "<PATH_TO_DATA>"
 S3R=$(python3 - $D <<'PYX'
 import os,sys
 D=sys.argv[1]; s3={}

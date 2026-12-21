@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# runner.sh <queue file> <snapdir> <parallel> [passes=6]: inside one Job, convert+gate every dataset of the queue, P at a time.
-# Claim per queue: mkdir R6/claims/<queue name>/<id>. A dataset locked by another converter (exit 5) gives its claim back
+# runner.sh <queue file> "<snapdir>" "<parallel>" [passes=6]: inside one Job, convert+gate every dataset of the queue, P at a time.
+# Claim per queue: mkdir R6/claims/<queue name>/"<id>". A dataset locked by another converter (exit 5) gives its claim back
 # and is retried in a later pass (passes 5 min apart).
-R6=<PATH_TO_DATA>
+R6="${DATA_DIR:-.}"
 Q=$1; S=$2; P=${3:-6}; NP=${4:-6}; QN=$(basename $Q); mkdir -p $R6/claims/$QN
 export R6 S QN
 for pass in $(seq 1 $NP); do
