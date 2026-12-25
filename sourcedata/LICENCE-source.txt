@@ -1,4 +1,0 @@
-Licence of the original release (OSF project 75fet): no license is stated in the source metadata.
-Licence URL: not stated.
-Source statement: no license information provided.
-The converted BIDS dataset is licensed CC-BY-4.0; this does not change the upstream source record.
