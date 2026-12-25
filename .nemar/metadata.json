@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The effects of interaction quality on neural synchrony during mother-child problem solving",
-  "description": "This dataset contains fNIRS hyperscanning recordings from mother-child dyads engaged in a joint problem-solving task. It was used to examine how interaction quality relates to inter-brain neural synchrony. The data are a BIDS-NIRS conversion of the OSF release, with 78 SNIRF recordings of raw light intensity from 39 dyads.",
-  "methods_description": "Recordings were acquired with a NIRx NIRScout 8-16 system using two wavelengths (760 and 850 nm) and 32 channels per recording, sampled at about 7.81 Hz. Original Homer .nirs files were converted to SNIRF 1.1 with the signal samples and time vectors preserved. Events come from the source marker matrix, and optode positions are template positions.",
+  "description": "This dataset contains fNIRS hyperscanning recordings from 39 mother-child dyads (78 recordings) collected during a joint problem-solving task. It was used to study how interaction quality relates to inter-brain neural synchrony. The data are raw light intensity recordings with 32 channels sampled at about 7.81 Hz, converted to BIDS-NIRS in SNIRF format from the OSF release.",
+  "methods_description": "Recordings were acquired with a NIRx NIRScout 8-16 system using two wavelengths (760 and 850 nm) at 7.81 Hz. Homer .nirs files were converted to SNIRF 1.1 with the original signal samples and time vectors preserved. Optode positions are template positions, and events are marker onsets without condition names or durations.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -41,7 +41,7 @@
       "term": "problem solving"
     },
     {
-      "term": "inter-brain synchrony"
+      "term": "interaction quality"
     }
   ],
   "related_identifiers": [
@@ -86,23 +86,15 @@
     "452 MB (184 files)"
   ],
   "formats": [
-    ".csv",
-    ".docx",
-    ".exp",
     ".html",
     ".json",
-    ".mat",
     ".md",
-    ".nirs",
-    ".pdf",
     ".py",
-    ".rtf",
-    ".sce",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
     ".yml"
   ],
-  "source_hash": "32af7fe1ee15e9fa644944b4c394a830066aa42027bf4e9fd1264451cdefc79b"
+  "source_hash": "d48cb841b90525221547a33a4e4991af33465b7b23f8bd1e37516d995aaee1df"
 }
