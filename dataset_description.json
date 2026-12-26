@@ -19,7 +19,7 @@
   "GeneratedBy": [
     {
       "Name": "fnirs_bids converter",
-      "Version": "1.0.12",
+      "Version": "7487420284",
       "CodeURL": "https://github.com/nemarDatasets/nm000944/tree/main/code",
       "Description": "Conversion of the OSF release to BIDS-NIRS."
     }
@@ -40,5 +40,5 @@
     "Max-Planck-Gesellschaft",
     "Deutsche Forschungsgemeinschaft"
   ],
-  "Version": "1.0.12"
+  "Version": "1.0.13"
 }

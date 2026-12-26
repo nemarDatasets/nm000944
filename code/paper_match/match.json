@@ -38,7 +38,7 @@
    {
     "what": "N",
     "paper": "46 mother-child pairs recruited, 42 analysed (84 people)",
-    "deposit": "78 sub-* folders (39 dyads x 2)",
+    "deposit": "78 sub-* folders (40 dyads: 38 with both members, 2 with one)",
     "quote": "From the initially recruited forty-six mother-child pairs, four were excluded due to either technical problems or children not complying with the given instructions.",
     "location": "Participants",
     "source": "https://api.elsevier.com/content/article/doi/10.1016/j.cortex.2019.11.020?view=FULL [Elsevier Article Retrieval API (TDM, matching only); paper doi:10.1016/j.cortex.2019.11.020; Participants, paragraph 24 of text/nm000944__0.txt]"
@@ -270,7 +270,7 @@
    "verdict": "disagree",
    "keep": "deposit data value (raw data wins)",
    "propose_overwrite": false,
-   "note": "42 analysed dyads = 84 people (42 mothers, 42 children); 46 dyads recruited; the deposit holds 39 dyads (78 people)"
+   "note": "42 analysed dyads = 84 people (42 mothers, 42 children); 46 dyads recruited; the deposit holds 40 dyads (78 people; 38 with both members, 2 with one)"
   },
   {
    "fact": "participants.age_mean",

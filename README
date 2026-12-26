@@ -1,44 +1,56 @@
 # The effects of interaction quality on neural synchrony during mother-child problem solving
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+BIDS-NIRS 1.10 conversion of the fNIRS recordings in the OSF release [75fet](https://osf.io/75fet). Mothers and their preschool children were recorded together (hyperscanning) while they solved tangram puzzles cooperatively and individually, with rest phases between tasks.
 
-BIDS-NIRS 1.10 conversion of the fNIRS release at [OSF 75fet](https://osf.io/75fet/), licensed **CC-BY-4.0**.
+## Source
 
-## Citation
+- Dataset: https://osf.io/75fet, DOI [10.17605/osf.io/75fet](https://doi.org/10.17605/osf.io/75fet)
+- Version converted: the release with OSF project revision date 2026-11-23
+- Paper: Nguyen T, Schleihauf H, Kayhan E, Matthes D, Vrticka P, Hoehl S (2020). The effects of interaction quality on neural synchrony during mother-child problem solving. *Cortex* 124:235-249. https://doi.org/10.1016/j.cortex.2019.11.020
 
-Trinh Nguyen, Stefanie Hoehl, Hanna Schleihauf, Ezgi Kayhan, Pascal Vrticka, and Daniel Matthes. “The effects of interaction quality on neural synchrony during mother-child problem solving.” *Cortex* 124 (2020): 235–249. https://doi.org/10.1016/j.cortex.2019.11.020
+Please cite both the OSF release and the paper.
+
+## Licence
+
+CC-BY-4.0. The OSF project states CC BY 4.0 as its licence, set on 2026-11-23. That licence covers the released recordings converted here. See `LICENSE`.
+
+## Ethics
+
+The paper states: "Procedures were approved by the local ethics committee." It also states that "mothers gave written consent for both themselves and their children before participating in the study."
 
 ## Dataset at a glance
 
-- 78 SNIRF recordings, 32 channels per recording, sampled at 7.81 Hz.
+- 78 participants, one SNIRF recording each (78 recordings), task label `problemsolving`.
+- 40 dyads: 38 with both members and 2 (dyads 05 and 11) with one member. The `group` column in `participants.tsv` is the dyad number.
+- 32 channels per recording: 16 source-detector pairs (8 sources, 8 detectors) at 760 and 850 nm.
+- Sampling rate 7.8125 Hz (the paper gives the rounded value 7.81 Hz).
 - Total recording duration: 31.37 hours.
-- Recordings are raw light intensity; no filtering, resampling, cropping, or rescaling was applied.
-- 39 mother-child dyads are represented by 78 recordings. The release does not identify which member of each dyad is the mother.
-- The 7.81 Hz rate is the paper’s rounded value; the recorded time step corresponds to 7.8125 Hz.
-- The BIDS dataset is licensed CC-BY-4.0. OSF’s upstream component does not state a separate license.
+- Device: NIRx NIRScout 8-16.
+- Raw light intensity. The conversion did not filter, resample, crop or rescale the signals.
+
+## Files converted and not converted
+
+The release holds 85 Homer `.nirs` recordings; 78 were converted to SNIRF 1.1. The other seven have no readable MATLAB file header. Two `.mat` recordings were not converted because the release does not say whether they hold raw or processed intensity.
+
+The original release files are not part of this dataset. Questionnaire, demographic, behavioural and wavelet-coherence tables, stimulus scripts and tangram templates remain available from OSF.
+
+## Privacy
+
+Participant labels are the study codes used in the public release file names; they contain no names or initials. The BIDS files give no acquisition dates.
+
+## Events
+
+There are 1192 events. They are the onsets in the marker matrix of each source file. The release does not name the conditions, so `condition_1` to `condition_6` are marker column numbers within one recording, and the same label can mean different conditions in different dyads. Durations are not available (`n/a`).
+
+## Known limitations
+
+- The release does not say which member of a dyad (`a` or `b`) is the mother.
+- The paper analyses 42 dyads (84 people); the converted files cover 40 dyads (78 people).
+- Optode positions are template positions from the source files, not measured on participants.
 
 ## Directory layout
 
-```text
-.
-├── code/          Conversion code, inputs, processing configuration, and QC records
-├── derivatives/   Processed neuroimaging outputs and report
-├── sourcedata/    Original OSF release and source records (109 files)
-├── CHANGES        Dataset version history
-├── dataset_description.json
-└── README
-```
-
-The original release is documented in [sourcedata/README](sourcedata/README). Its five `CARE_*.sce` files contain a generic Presentation script authoring date (`01.07.2017`) in lines 1–5; these are script headers, not participant recording dates.
-
-## Conversion and limitations
-
-Homer `.nirs` files were converted to SNIRF 1.1. The conversion preserves the original signal samples and time vectors. Seven released `.nirs` files have no readable MATLAB file header and are not included in the BIDS conversion. Two `.mat` files use a data variable other than the documented raw intensity variable and were not converted. Source files remain documented under `sourcedata/`.
-
-Events represent onsets from the source marker matrix. The source does not preserve condition names, so `condition_k` labels identify marker columns within each recording and may not map consistently across dyads. Durations are unavailable. Optode positions are template positions from the source Homer structure, not participant-measured locations.
-
-The associated paper reports 42 analysed dyads (84 people), while the release contains 39 dyads (78 recordings). The deposited recordings were retained as released. The paper describes a NIRx NIRScout 8-16 system, two wavelengths (760 and 850 nm), and 7.81 Hz sampling.
-
-## Code and processing
-
-`code/conversion/run.sh` documents conversion from the bundled source data. `code/processing/` contains a configurable fNIRS processing pipeline; see its README for usage. `code/qc/` contains conversion quality summaries.
+- `sub-*/nirs/`: recordings with channel, event, optode and coordinate files.
+- `code/`: conversion code, processing configuration and quality-check records; see `code/README`.
+- `derivatives/neuralreport/`: automated metadata and timeline report. It did not run a signal analysis.
+- `CHANGES`: version history.

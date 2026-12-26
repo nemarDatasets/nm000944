@@ -137,7 +137,7 @@
       "confidence": "paper",
       "source": "paper doi:10.1016/j.cortex.2019.11.020, Participants, paragraph 24 (paper/report match 2026-11-08)",
       "quote": "Data from forty-two mothers (mean age 36.26 years; SD = 4.81 years; range = 28–46 years) || From the initially recruited forty-six mother-child pairs, four were excluded due to either technical",
-      "note": "paper/report match verdict disagree: the deposited data show 78; the data were kept (42 analysed dyads = 84 people (42 mothers, 42 children); 46 dyads recruited; the deposit holds 39 dyads (78 people))"
+      "note": "paper/report match verdict disagree: the deposited data show 78; the data were kept (42 analysed dyads = 84 people (42 mothers, 42 children); 46 dyads recruited; the deposit holds 40 dyads (78 people; 38 with both members, 2 with one))"
     },
     "participants.age_mean": {
       "value": {
