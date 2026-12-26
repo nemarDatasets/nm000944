@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "The effects of interaction quality on neural synchrony during mother-child problem solving",
-  "description": "fNIRS hyperscanning recordings from mothers and their preschool children while they solved tangram puzzles cooperatively and individually, with rest phases between tasks. The dataset was designed to examine how interaction quality relates to inter-brain neural synchrony. It contains 78 SNIRF recordings from 40 dyads, converted to BIDS-NIRS from the OSF release.",
-  "methods_description": "Dyads were recorded simultaneously with a NIRx NIRScout 8-16 system. Each recording has 16 source-detector pairs (8 sources, 8 detectors) at 760 and 850 nm, sampled at 7.8125 Hz. Raw light intensity was converted from Homer .nirs files to SNIRF 1.1 without filtering, resampling, cropping or rescaling.",
+  "description": "This dataset contains fNIRS hyperscanning recordings from mothers and their preschool children as they solved tangram puzzles cooperatively and individually, with rest phases between tasks. It was designed to examine how interaction quality relates to inter-brain neural synchrony during mother-child problem solving. The data comprise 78 participants from 40 dyads, converted from the OSF release to BIDS-NIRS (SNIRF) format.",
+  "methods_description": "Recordings were acquired with a NIRx NIRScout 8-16 system (8 sources, 8 detectors, 16 source-detector pairs, 32 channels at 760 and 850 nm) at 7.8125 Hz. According to the associated paper, the planned task durations were 120 s for each cooperative and individual tangram puzzle task, 80 s for each rest phase and 240 s for the final conversation. The converted files do not give measured durations, and event durations are n/a. Raw light intensity was converted from Homer .nirs files to SNIRF without filtering, resampling, cropping or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -41,7 +41,7 @@
       "term": "problem solving"
     },
     {
-      "term": "tangram"
+      "term": "tangram puzzle"
     }
   ],
   "related_identifiers": [
@@ -96,5 +96,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ccba05f1d454cfbb78f3b4d08957ee1ff588c0e34040e34e69df593a179d4be4"
+  "source_hash": "861a8e5dcd50a60f438f6cd6f6ba8aed4ecf5441f42728b11191778dd4b12867"
 }
