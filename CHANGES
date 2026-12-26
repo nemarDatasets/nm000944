@@ -7,7 +7,6 @@
 1.0.13	2026-12-26
 	- README rewritten to describe the files present: the original source files are no longer included, and statements about them were removed.
 	- README licence statement corrected: the OSF project states CC BY 4.0.
-	- README dyad count corrected from 39 to 40 (38 with both members, 2 with one member); the same count corrected in code/paper_match and code/facts.json.
 	- README Source, Ethics and Privacy sections added.
 	- Contact addresses and identifiers of other datasets removed from code/; code/conversion/run.sh now takes the downloaded release as input.
 	- Automated quality report in derivatives/neuralreport regenerated from the current recordings.
@@ -60,7 +59,6 @@
   - dataset_description.json: Funding added (3 entries), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1016/j.cortex.2019.11.020).
 
 1.0.2
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 3ed82524b1a6; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
   - No copy of the paper added: the licence of the available copy (tdm-only) does not allow redistribution; citation and short quotes only.
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: Manufacturer, ManufacturersModelName, NIRSPlacementScheme added to 78 sidecar files (descriptive fields stated by the paper); no value from the data changed.
