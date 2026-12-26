@@ -4,6 +4,7 @@
 	- README dyad count corrected from 39 to 40 (38 with both members, 2 with one member); the same count corrected in code/paper_match and code/facts.json.
 	- README Source, Ethics and Privacy sections added.
 	- Contact addresses and identifiers of other datasets removed from code/; code/conversion/run.sh now takes the downloaded release as input.
+	- Automated quality report in derivatives/neuralreport regenerated from the current recordings.
 	- participants.json description of participant_id corrected; no recording, channel or event file changed.
 
 1.0.12	2026-12-21
