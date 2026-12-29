@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000944-blue)](https://doi.org/10.82901/nemar.nm000944)
+
 # The effects of interaction quality on neural synchrony during mother-child problem solving
 
 BIDS-NIRS 1.10 conversion of the fNIRS recordings in the OSF release [75fet](https://osf.io/75fet). Mothers and their preschool children were recorded together (hyperscanning) while they solved tangram puzzles cooperatively and individually, with rest phases between tasks.
