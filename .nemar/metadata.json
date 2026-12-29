@@ -1,8 +1,8 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "The effects of interaction quality on neural synchrony during mother-child problem solving",
-  "description": "This dataset contains fNIRS hyperscanning recordings from mothers and their preschool children as they solved tangram puzzles cooperatively and individually, with rest phases between tasks. It was designed to examine how interaction quality relates to inter-brain neural synchrony during mother-child problem solving. The data comprise 78 participants from 40 dyads, converted from the OSF release to BIDS-NIRS (SNIRF) format.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from mother-child dyads during a joint problem-solving task. It was collected to examine how the quality of interaction relates to interpersonal neural synchrony between mother and child. The data were converted to BIDS-NIRS format from the original OSF release.",
   "methods_description": "Recordings were acquired with a NIRx NIRScout 8-16 system (8 sources, 8 detectors, 16 source-detector pairs, 32 channels at 760 and 850 nm) at 7.8125 Hz. According to the associated paper, the planned task durations were 120 s for each cooperative and individual tangram puzzle task, 80 s for each rest phase and 240 s for the final conversation. The converted files do not give measured durations, and event durations are n/a. Raw light intensity was converted from Homer .nirs files to SNIRF without filtering, resampling, cropping or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
@@ -41,7 +41,7 @@
       "term": "problem solving"
     },
     {
-      "term": "tangram puzzle"
+      "term": "social interaction"
     }
   ],
   "related_identifiers": [
@@ -96,5 +96,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "861a8e5dcd50a60f438f6cd6f6ba8aed4ecf5441f42728b11191778dd4b12867"
+  "source_hash": "981337a8e9cc8396179151fa7e3dc1153bfa226ae05b3bdc0eeeed9d5c28a344"
 }
