@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The effects of interaction quality on neural synchrony during mother-child problem solving",
-  "description": "This dataset contains fNIRS hyperscanning recordings from mothers and their preschool children who solved tangram puzzles cooperatively and individually, with rest phases and a final conversation. It was designed to examine how interaction quality relates to neural synchrony during mother-child problem solving. The data are a BIDS-NIRS conversion of an OSF release, comprising 78 participants from 40 dyads recorded as raw light intensity in SNIRF format.",
-  "methods_description": "Dyads were recorded simultaneously with a NIRx NIRScout 8-16 system (8 sources, 8 detectors, 16 source-detector pairs, 32 channels at 760 and 850 nm) at 7.8125 Hz. Tasks comprised cooperative and individual tangram puzzles (120 s each), rests (80 s) and a 240 s conversation. Original Homer .nirs files were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains fNIRS hyperscanning recordings of mothers and their preschool children collected while they solved tangram puzzles cooperatively and individually, with rest phases in between. It supports investigation of how mother-child interaction quality relates to inter-brain neural synchrony. The recordings are raw light-intensity data from 78 participants across 40 dyads, converted to BIDS-NIRS from an OSF release.",
+  "methods_description": "Mother-child dyads were recorded simultaneously with a NIRx NIRScout 8-16 system (8 sources, 8 detectors, 16 source-detector pairs, 32 channels, 760 and 850 nm) at 7.8125 Hz. Participants performed cooperative and individual tangram puzzle tasks (120 s each) with rest phases (80 s) and a final conversation (240 s). Original Homer .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -41,7 +41,15 @@
       "term": "problem solving"
     },
     {
-      "term": "preschool children"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Mother-Child Relations",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009034"
     }
   ],
   "related_identifiers": [
@@ -83,7 +91,7 @@
     "nirs"
   ],
   "sizes": [
-    "230 MB (80 files)"
+    "230 MB (79 files)"
   ],
   "formats": [
     ".html",
@@ -96,5 +104,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "22d9f8d32b74cfd14a6cc144f2c841effc5e8e4b537cd89859708707064e1aad"
+  "source_hash": "ede054fb5c31c8efb065000635d3daab0a986daa2fe530dd1e873cc02c29c3a9"
 }
