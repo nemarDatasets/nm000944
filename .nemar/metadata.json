@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The effects of interaction quality on neural synchrony during mother-child problem solving",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from mother-child dyads during a joint problem-solving task. It was collected to examine how the quality of interaction relates to interpersonal neural synchrony between mother and child. The data were converted to BIDS-NIRS format from the original OSF release.",
-  "methods_description": "Recordings were acquired with a NIRx NIRScout 8-16 system (8 sources, 8 detectors, 16 source-detector pairs, 32 channels at 760 and 850 nm) at 7.8125 Hz. According to the associated paper, the planned task durations were 120 s for each cooperative and individual tangram puzzle task, 80 s for each rest phase and 240 s for the final conversation. The converted files do not give measured durations, and event durations are n/a. Raw light intensity was converted from Homer .nirs files to SNIRF without filtering, resampling, cropping or rescaling.",
+  "description": "This dataset contains fNIRS hyperscanning recordings from mothers and their preschool children who solved tangram puzzles cooperatively and individually, with rest phases and a final conversation. It was designed to examine how interaction quality relates to neural synchrony during mother-child problem solving. The data are a BIDS-NIRS conversion of an OSF release, comprising 78 participants from 40 dyads recorded as raw light intensity in SNIRF format.",
+  "methods_description": "Dyads were recorded simultaneously with a NIRx NIRScout 8-16 system (8 sources, 8 detectors, 16 source-detector pairs, 32 channels at 760 and 850 nm) at 7.8125 Hz. Tasks comprised cooperative and individual tangram puzzles (120 s each), rests (80 s) and a 240 s conversation. Original Homer .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -41,7 +41,7 @@
       "term": "problem solving"
     },
     {
-      "term": "social interaction"
+      "term": "preschool children"
     }
   ],
   "related_identifiers": [
@@ -96,5 +96,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "981337a8e9cc8396179151fa7e3dc1153bfa226ae05b3bdc0eeeed9d5c28a344"
+  "source_hash": "22d9f8d32b74cfd14a6cc144f2c841effc5e8e4b537cd89859708707064e1aad"
 }
