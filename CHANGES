@@ -1,3 +1,6 @@
+1.0.15	2026-12-29
+	- Restored the full README as the single README.md, replacing a three-line stub that sat beside it. No recording, channel or event file changed.
+
 1.0.14	2026-12-26
 	- README Licence section: states who set the OSF licence and when, and how the data access statement in the paper relates to the recordings included here.
 	- README Ethics section: names the approving body as the paper does and gives the section of the paper that is quoted.
